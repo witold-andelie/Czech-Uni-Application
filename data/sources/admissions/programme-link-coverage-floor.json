@@ -1,9 +1,9 @@
 {
   "note": "Committed regression floor for data/sources/admissions/programme-links.json. CI fails when any school or the total resolves fewer school-owned programme pages than this. Raise it when coverage genuinely improves; revise it with the reason recorded in revisionNotes when the register itself shrinks.",
-  "recordedFromGeneratedAt": "2026-12-04T15:25:50Z",
+  "recordedFromGeneratedAt": "2026-12-07T15:48:37Z",
   "denominatorBasis": "MŠMT register rows published for the school in the active inventory",
-  "resolvedTotal": 4197,
-  "offeringsTotal": 5107,
+  "resolvedTotal": 4201,
+  "offeringsTotal": 5117,
   "schoolNames": {
     "msmt-vs_14000": "Masarykova univerzita",
     "msmt-vs_41000": "Česká zemědělská univerzita v Praze",
@@ -52,7 +52,7 @@
     "msmt-vs_12000": 209,
     "msmt-vs_13000": 135,
     "msmt-vs_14000": 449,
-    "msmt-vs_15000": 400,
+    "msmt-vs_15000": 401,
     "msmt-vs_16000": 3,
     "msmt-vs_17000": 140,
     "msmt-vs_18000": 97,
@@ -93,7 +93,7 @@
     "msmt-vs_7j000": 3,
     "msmt-vs_7m000": 0,
     "msmt-vs_7n000": 0,
-    "msmt-vs_7p000": 1,
+    "msmt-vs_7p000": 4,
     "msmt-vs_7r000": 0,
     "msmt-vs_7s000": 19,
     "msmt-vs_7t000": 3,
@@ -127,6 +127,7 @@
     "2026-10-28: lowered automatically by 3 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_23000 inv-0aec16933a5f, inv-2083e7bc7ed3, inv-5d91ed50b702",
     "2026-11-01: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_12000 inv-722bdd8083a8",
     "2026-11-02: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_17000 inv-c37ca6b26b86",
-    "2026-11-04: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_15000 inv-6d90dda22ced"
+    "2026-11-04: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_15000 inv-6d90dda22ced",
+    "2026-12-07: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_15000 inv-5525a95da056"
   ]
 }
