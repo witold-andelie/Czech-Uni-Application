@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:30:29Z",
+  "generatedAt": "2026-12-07T15:49:10Z",
   "dataClass": "operational_coverage_audit",
   "catalogKind": "coverage_evidence_not_opportunity_publication",
   "schemaVersion": 2,
@@ -12,10 +12,10 @@
     "supportedPaidMaster": "supportedCandidate AND the paidMaster facts"
   },
   "publication": {
-    "activeVersion": "v2026-12-07.1",
-    "publishedAt": "2026-12-07T13:30:29Z",
-    "candidateGenerationId": "cg-af67c4cc290044a4859c0df7e17c1eb8",
-    "sourceRunSetDigest": "sha256:a0bfb1f9184d2e4c2bdf04163ceba6b501d70f1cdc64cfaf28b8fe195ea23f8e",
+    "activeVersion": "v2026-12-07.2",
+    "publishedAt": "2026-12-07T15:49:10Z",
+    "candidateGenerationId": "cg-ec0f4228b7e446c1882f86ad0014cd06",
+    "sourceRunSetDigest": "sha256:2d8095519b0693e7edf93e966543ccae26b8b165dc66134c19e91028aada1588",
     "reportBoundToActiveVersion": true,
     "historical": false
   },
@@ -37,7 +37,7 @@
     "directoryHarvestComplete": true,
     "englishCzechUuidSetsMatch": true,
     "directoryReportsApplicationsOpen": 0,
-    "displayedRegisterInventoryRecords": 5108,
+    "displayedRegisterInventoryRecords": 5120,
     "displayedRegisterInventoryInstitutions": 53,
     "completeAdmissionsCatalogueClaim": false,
     "priorityInstitutionSources": {
@@ -144,15 +144,15 @@
     "claimBoundary": "The DZS source snapshot is complete for its reported directory result, but it is not the legal register or the authority for each university application window. Candidate records remain outside formal publication until source and zh-CN/en/cs review passes.",
     "programmePageLinks": {
       "source": "resolve_programme_links.py",
-      "linkIndexGeneratedAt": "2026-12-04T15:25:50Z",
-      "publishedSnapshotCount": 4194,
+      "linkIndexGeneratedAt": "2026-12-07T15:48:37Z",
+      "publishedSnapshotCount": 4198,
       "denominator": "register rows in the pinned published inventory snapshot",
       "totals": {
         "schools": 53,
-        "registerRows": 5108,
-        "rowsWithSchoolProgrammePage": 4194,
-        "rowsShowingUniversitySite": 914,
-        "registerRowCoveragePercent": 82.1
+        "registerRows": 5120,
+        "rowsWithSchoolProgrammePage": 4198,
+        "rowsShowingUniversitySite": 922,
+        "registerRowCoveragePercent": 82.0
       },
       "schools": [
         {
@@ -185,10 +185,10 @@
         },
         {
           "institutionId": "msmt-vs_15000",
-          "registerRows": 488,
-          "rowsWithSchoolProgrammePage": 400,
-          "rowsShowingUniversitySite": 88,
-          "registerRowCoveragePercent": 82.0
+          "registerRows": 494,
+          "rowsWithSchoolProgrammePage": 401,
+          "rowsShowingUniversitySite": 93,
+          "registerRowCoveragePercent": 81.2
         },
         {
           "institutionId": "msmt-vs_16000",
@@ -241,10 +241,10 @@
         },
         {
           "institutionId": "msmt-vs_24000",
-          "registerRows": 122,
+          "registerRows": 126,
           "rowsWithSchoolProgrammePage": 115,
-          "rowsShowingUniversitySite": 7,
-          "registerRowCoveragePercent": 94.3
+          "rowsShowingUniversitySite": 11,
+          "registerRowCoveragePercent": 91.3
         },
         {
           "institutionId": "msmt-vs_25000",
@@ -290,10 +290,10 @@
         },
         {
           "institutionId": "msmt-vs_43000",
-          "registerRows": 145,
+          "registerRows": 147,
           "rowsWithSchoolProgrammePage": 128,
-          "rowsShowingUniversitySite": 17,
-          "registerRowCoveragePercent": 88.3
+          "rowsShowingUniversitySite": 19,
+          "registerRowCoveragePercent": 87.1
         },
         {
           "institutionId": "msmt-vs_51000",
@@ -473,9 +473,9 @@
         {
           "institutionId": "msmt-vs_7p000",
           "registerRows": 10,
-          "rowsWithSchoolProgrammePage": 1,
-          "rowsShowingUniversitySite": 9,
-          "registerRowCoveragePercent": 10.0
+          "rowsWithSchoolProgrammePage": 4,
+          "rowsShowingUniversitySite": 6,
+          "registerRowCoveragePercent": 40.0
         },
         {
           "institutionId": "msmt-vs_7r000",
@@ -560,7 +560,7 @@
       "national_aggregator": 1
     },
     "independentNonHeiOfficialSources": 14,
-    "inventoryRows": 5108,
+    "inventoryRows": 5120,
     "discoveredCandidates": 920,
     "currentCandidates": 265,
     "supportedCandidates": 239,
