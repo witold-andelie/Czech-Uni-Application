@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:26:26Z",
+  "generatedAt": "2026-12-16T16:27:19Z",
   "dataClass": "operational_coverage_audit",
   "catalogKind": "coverage_evidence_not_opportunity_publication",
   "schemaVersion": 2,
@@ -12,10 +12,10 @@
     "supportedPaidMaster": "supportedCandidate AND the paidMaster facts"
   },
   "publication": {
-    "activeVersion": "v2026-12-16.1",
-    "publishedAt": "2026-12-16T15:26:26Z",
-    "candidateGenerationId": "cg-e42530a5d9314a699b56b359e551f28b",
-    "sourceRunSetDigest": "sha256:d2ba13ccbacf0dd167a7a0edf83188a234405ad575ca6d52c3d3481e4fd8d31f",
+    "activeVersion": "v2026-12-16.2",
+    "publishedAt": "2026-12-16T16:27:19Z",
+    "candidateGenerationId": "cg-8a0b841afaaf4cb4ad095a2d1c7bcf14",
+    "sourceRunSetDigest": "sha256:6bd2e90b33607e62fd9494ebda0c114002f49dd3fa8d67457e54918527bce6da",
     "reportBoundToActiveVersion": true,
     "historical": false
   },
@@ -37,7 +37,7 @@
     "directoryHarvestComplete": true,
     "englishCzechUuidSetsMatch": true,
     "directoryReportsApplicationsOpen": 0,
-    "displayedRegisterInventoryRecords": 5120,
+    "displayedRegisterInventoryRecords": 5125,
     "displayedRegisterInventoryInstitutions": 53,
     "completeAdmissionsCatalogueClaim": false,
     "priorityInstitutionSources": {
@@ -144,14 +144,14 @@
     "claimBoundary": "The DZS source snapshot is complete for its reported directory result, but it is not the legal register or the authority for each university application window. Candidate records remain outside formal publication until source and zh-CN/en/cs review passes.",
     "programmePageLinks": {
       "source": "resolve_programme_links.py",
-      "linkIndexGeneratedAt": "2026-12-13T20:00:45Z",
-      "publishedSnapshotCount": 4200,
+      "linkIndexGeneratedAt": "2026-12-16T16:26:41Z",
+      "publishedSnapshotCount": 4201,
       "denominator": "register rows in the pinned published inventory snapshot",
       "totals": {
         "schools": 53,
-        "registerRows": 5120,
-        "rowsWithSchoolProgrammePage": 4200,
-        "rowsShowingUniversitySite": 920,
+        "registerRows": 5125,
+        "rowsWithSchoolProgrammePage": 4201,
+        "rowsShowingUniversitySite": 924,
         "registerRowCoveragePercent": 82.0
       },
       "schools": [
@@ -185,10 +185,10 @@
         },
         {
           "institutionId": "msmt-vs_15000",
-          "registerRows": 494,
+          "registerRows": 499,
           "rowsWithSchoolProgrammePage": 401,
-          "rowsShowingUniversitySite": 93,
-          "registerRowCoveragePercent": 81.2
+          "rowsShowingUniversitySite": 98,
+          "registerRowCoveragePercent": 80.4
         },
         {
           "institutionId": "msmt-vs_16000",
@@ -263,9 +263,9 @@
         {
           "institutionId": "msmt-vs_27000",
           "registerRows": 296,
-          "rowsWithSchoolProgrammePage": 239,
-          "rowsShowingUniversitySite": 57,
-          "registerRowCoveragePercent": 80.7
+          "rowsWithSchoolProgrammePage": 240,
+          "rowsShowingUniversitySite": 56,
+          "registerRowCoveragePercent": 81.1
         },
         {
           "institutionId": "msmt-vs_28000",
@@ -560,7 +560,7 @@
       "national_aggregator": 1
     },
     "independentNonHeiOfficialSources": 14,
-    "inventoryRows": 5120,
+    "inventoryRows": 5125,
     "discoveredCandidates": 991,
     "currentCandidates": 259,
     "supportedCandidates": 245,
