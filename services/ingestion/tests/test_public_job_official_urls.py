@@ -62,3 +62,11 @@ def test_czu_pozice_pages_are_vacancies_and_the_bare_listing_is_not() -> None:
     assert official_detail_allowed("https://jobs.czu.cz/pozice/fld-asistent/", {"url": ""}) == (True, None)
     assert official_detail_allowed("https://jobs.czu.cz/pozice/733/", {"url": ""}) == (True, None)
     assert official_detail_allowed("https://jobs.czu.cz/pozice/", {"url": ""})[1] == "official-detail-url-is-generic-listing"
+
+
+def test_czu_english_only_vacancy_pages_are_vacancies() -> None:
+    """FTA's assistant professor, 2026-12-22: a real page refused as a listing."""
+    url = "https://jobs.czu.cz/en/pozice/fta-assistant-professor/"
+    assert official_detail_allowed(url, {"url": ""}) == (True, None)
+    for listing in ("https://jobs.czu.cz/en/pozice/", "https://jobs.czu.cz/en/", "https://jobs.czu.cz/en/about/"):
+        assert official_detail_allowed(listing, {"url": ""})[1] == "official-detail-url-is-generic-listing"

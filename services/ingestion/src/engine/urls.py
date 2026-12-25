@@ -79,7 +79,8 @@ def is_generic_listing_url(url: str, source: dict) -> bool:
             return True
     # ČZU's vacancy pages were /job/<slug>/ and, since the 2026-10 site, are
     # /pozice/<slug>/; the bare /pozice/ and every other page is the listing.
-    if host == "jobs.czu.cz" and not re.match(r"^/(?:job|pozice)/[^/]+$", path.casefold()):
+    # A post published in English only sits under /en/pozice/<slug>/.
+    if host == "jobs.czu.cz" and not re.match(r"^(?:/(?:en|cs))?/(?:job|pozice)/[^/]+$", path.casefold()):
         return True
     return False
 

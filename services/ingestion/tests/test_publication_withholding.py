@@ -28,6 +28,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "services" / "ingestion" / "src"))
 
@@ -42,15 +44,41 @@ from live_evidence import (  # noqa: E402
 
 SOURCES = ROOT / "data" / "sources"
 CANDIDATES = SOURCES / "browse" / "nine-hei-jobs.json"
-LIVE_EVIDENCE = SOURCES / "coverage" / "live-title-verification.json"
+COMMITTED_EVIDENCE = SOURCES / "coverage" / "live-title-verification.json"
+LIVE_EVIDENCE = COMMITTED_EVIDENCE
 
 
-def staged_selection(tmp_path: Path, evidence: Path = LIVE_EVIDENCE) -> tuple[list[dict], dict]:
+@pytest.fixture(scope="module", autouse=True)
+def evidence_as_of_today(tmp_path_factory):
+    """The committed evidence with its newest check moved to now.
+
+    These tests pin what selection does with fresh and failed checks. Whether a
+    refresh ran in the last seven days is not theirs: read as committed, a week
+    without one turns CI red and the deploy is skipped.
+    """
+    global LIVE_EVIDENCE
+    evidence = json.loads(COMMITTED_EVIDENCE.read_text(encoding="utf-8"))
+    stamps = [
+        (row, key, moment)
+        for row in evidence["rows"]
+        for key in ("checkedAt", "verifiedAt")
+        if (moment := parse_ts(row.get(key))) is not None
+    ]
+    shift = datetime.now(timezone.utc) - max(moment for _row, _key, moment in stamps)
+    for row, key, moment in stamps:
+        row[key] = (moment + shift).strftime("%Y-%m-%dT%H:%M:%SZ")
+    LIVE_EVIDENCE = tmp_path_factory.mktemp("evidence") / COMMITTED_EVIDENCE.name
+    LIVE_EVIDENCE.write_text(json.dumps(evidence, ensure_ascii=False), encoding="utf-8")
+    yield
+    LIVE_EVIDENCE = COMMITTED_EVIDENCE
+
+
+def staged_selection(tmp_path: Path, evidence: Path | None = None) -> tuple[list[dict], dict]:
     """Run the publication selection over the real candidate file."""
     staging = tmp_path / "candidate" / "browse"
     staging.mkdir(parents=True)
     shutil.copy(CANDIDATES, staging / "nine-hei-jobs.json")
-    publish._select_approved_jobs(tmp_path / "candidate", evidence)
+    publish._select_approved_jobs(tmp_path / "candidate", evidence or LIVE_EVIDENCE)
     payload = json.loads((staging / "nine-hei-jobs.json").read_text(encoding="utf-8"))
     return payload["jobs"], payload["publicationSelection"]
 
@@ -251,3 +279,38 @@ def test_a_record_the_live_gate_cannot_confirm_is_still_withheld(tmp_path: Path)
     assert withheld["job-unannounced"].get("liveEvidence"), (
         "a record withheld for its pay state would show the old, withdrawn rule"
     )
+
+
+def select_with_broken(tmp_path: Path, idents: set[str]) -> tuple[list[str], list[str], dict]:
+    """Selection over the real candidate file with *idents* failing the contract."""
+    root = tmp_path / "candidate"
+    (root / "browse").mkdir(parents=True)
+    shutil.copy(SOURCES / "msmt-hei-baseline.json", root / "msmt-hei-baseline.json")
+    payload = json.loads(CANDIDATES.read_text(encoding="utf-8"))
+    for job in payload["jobs"]:
+        if job["id"] in idents:
+            job["applicationUrl"] = "data:text/html,unsafe"
+    path = root / "browse" / "nine-hei-jobs.json"
+    path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+    _excluded, errors = publish._select_approved_jobs(root, LIVE_EVIDENCE)
+    selected = json.loads(path.read_text(encoding="utf-8"))
+    return [job["id"] for job in selected["jobs"]], errors, selected["publicationSelection"]
+
+
+def test_one_record_the_contract_refuses_is_withheld_and_the_rest_published(tmp_path: Path, capsys) -> None:
+    """A bad field on one record once failed CI, refresh, auto-review and link merge together."""
+    before, errors, _selection = select_with_broken(tmp_path / "clean", set())
+    assert errors == []
+    victim = sorted(before)[0]
+    published, errors, selection = select_with_broken(tmp_path / "broken", {victim})
+    assert errors == []
+    assert sorted(published) == sorted(set(before) - {victim})
+    reasons = next(item["reasons"] for item in selection["withheld"] if item["id"] == victim)
+    assert any("applicationUrl" in reason and victim in reason for reason in reasons), reasons
+    assert "::warning title=Withheld by the publication contract::" in capsys.readouterr().out
+
+
+def test_many_records_the_contract_refuses_fail_the_publication(tmp_path: Path) -> None:
+    before, _errors, _selection = select_with_broken(tmp_path / "clean", set())
+    _published, errors, _selection = select_with_broken(tmp_path / "broken", set(before))
+    assert any(error.startswith("CONTRACT_WITHHELD_TOO_MANY") for error in errors), errors[:3]

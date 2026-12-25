@@ -165,6 +165,10 @@ def run_tick(manager=None, *, budget=None, task_timeout=900,
             f"ci_refresh: finish {kind} elapsed_s={int(clock() - started)} failed={failed} error={error}",
             log,
         )
+        if failed:
+            # The workflow step continues on error, so without an annotation a
+            # task failed for weeks in green runs (directory, 2026-11 to 12).
+            _emit(f"::warning title=Refresh task failed::{kind}: {error or info.get('lastError')}", log)
         output.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     output.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     return report

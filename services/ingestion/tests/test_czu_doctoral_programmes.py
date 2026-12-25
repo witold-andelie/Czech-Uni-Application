@@ -199,3 +199,25 @@ def test_many_offerings_missing_from_the_calls_still_stop_the_pass() -> None:
     _drop_titles(assets, 3)
     with pytest.raises(doctoral.HarvestIncomplete, match="were not found in faculty evidence"):
         doctoral.build_catalog(_inventory(), assets, now=datetime(2026, 10, 9, 12, 0, tzinfo=timezone.utc))
+
+
+def test_a_call_taken_down_after_its_rounds_ended_keeps_the_rows_without_a_window() -> None:
+    """2026-12: FZP replaced its English 2026/2027 regulation and the old file went 404."""
+    gone = "czu-dsp-fzp-en-2026-2027"
+    after = datetime(2026, 12, 25, tzinfo=timezone.utc)
+    assert doctoral._rounds_over(gone, after)
+    assert not doctoral._rounds_over(gone, datetime(2026, 8, 1, tzinfo=timezone.utc))
+    # A programme list carries no window, so losing it is never silently accepted.
+    assert not doctoral._rounds_over("czu-dsp-pef-czech-programmes", after)
+
+    assets = _complete_assets()
+    assets.pop(gone)
+    catalog = doctoral.build_catalog(_inventory(), assets, now=after, withdrawn=frozenset({gone}))
+    rows = [
+        item for item in catalog["programmes"]
+        if item["facultySlug"] == "fzp" and item["studyLanguage"] == "en"
+    ]
+    assert rows and len(catalog["programmes"]) == len(_register_rows())
+    for item in rows:
+        assert item["admissionAnnouncement"] == "withdrawn_by_faculty"
+        assert item["applicationWindows"] == [] and item["applicationStatus"] == "unknown"

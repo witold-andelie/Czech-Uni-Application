@@ -515,6 +515,18 @@ def _programme_status(windows: list[dict]) -> str:
     return "unknown"
 
 
+def _rounds_over(source_id: str, now: datetime) -> bool:
+    """True when every application window read from this document has ended."""
+    windows = [
+        window
+        for rule in FACULTY_RULES.values()
+        for rows in rule.get("windows", {}).values()
+        for window in rows
+        if window["sourceId"] == source_id
+    ]
+    return bool(windows) and all(_window_status(window, now) == "closed" for window in windows)
+
+
 def _verified_windows(rule: dict, language: str, assets: dict[str, dict], now: datetime) -> list[dict]:
     result: list[dict] = []
     for source_window in rule.get("windows", {}).get(language, ()):
@@ -553,6 +565,7 @@ def build_catalog(
     assets: dict[str, dict],
     *,
     now: datetime,
+    withdrawn: frozenset[str] = frozenset(),
 ) -> dict:
     rows = _load_doctoral_inventory(inventory_payload)
     baseline_faculties = {item["faculty"] for item in rows}
@@ -582,7 +595,10 @@ def build_catalog(
             aliases = TITLE_ALIASES.get(row["titleOriginal"], ())
             matched_ids: list[str] = []
             matched_variant: str | None = None
-            for source_id in evidence_ids:
+            replaced = withdrawn.intersection(
+                [*evidence_ids, *(item["sourceId"] for item in rule.get("windows", {}).get(row["studyLanguage"], ()))]
+            )
+            for source_id in () if replaced else evidence_ids:
                 source = assets.get(source_id)
                 if source is None:
                     raise HarvestIncomplete(f"Programme source was not fetched: {source_id}")
@@ -615,7 +631,9 @@ def build_catalog(
                         "sourceTitleVariant": None,
                         "applicationWindows": [],
                         "applicationStatus": "unknown",
-                        "admissionAnnouncement": "not_in_current_announcement",
+                        "admissionAnnouncement": (
+                            "withdrawn_by_faculty" if replaced else "not_in_current_announcement"
+                        ),
                         "applyUrl": rule.get("applyUrl", GENERAL_APPLY_URL),
                         "generalApplyPortalUrl": GENERAL_APPLY_URL,
                         "publicationStatus": "candidate_not_published",
@@ -671,10 +689,11 @@ def build_catalog(
             }
         )
 
-    if len(unannounced) > MAX_UNANNOUNCED_OFFERINGS:
+    unnamed = [item for item in unannounced if item["admissionAnnouncement"] == "not_in_current_announcement"]
+    if len(unnamed) > MAX_UNANNOUNCED_OFFERINGS:
         raise HarvestIncomplete(
             "CZU doctoral offerings were not found in faculty evidence: "
-            + "; ".join(f"{item['faculty']} / {item['studyLanguage']} / {item['titleOriginal']}" for item in unannounced)
+            + "; ".join(f"{item['faculty']} / {item['studyLanguage']} / {item['titleOriginal']}" for item in unnamed)
         )
     programmes.extend(unannounced)
     programmes.sort(key=lambda item: (item["studyLanguage"], item["titleOriginal"].casefold()))
@@ -766,6 +785,18 @@ def build_catalog(
     }
 
 
+def _read_asset(spec: dict, status: int, headers: dict[str, str], body: bytes) -> str:
+    """The text of one faculty document, which must still be the reviewed call."""
+    if status != 200 or not body:
+        raise HarvestIncomplete(f"CZU doctoral source fetch failed: status={status} url={spec['url']}")
+    text = _extract_asset_text(spec, body, headers)
+    folded = _fold(text)
+    for token in spec.get("expectedTokens", ()):
+        if _fold(token) not in folded:
+            raise HarvestIncomplete(f"CZU doctoral source {spec['id']} omitted expected token {token!r}")
+    return text
+
+
 def harvest_catalog(
     fetch_asset: FetchAsset = request_asset,
     *,
@@ -784,22 +815,22 @@ def harvest_catalog(
         raw_dir = ROOT / "work" / "raw" / current.date().isoformat() / "czu-doctoral"
 
     assets: dict[str, dict] = {}
+    withdrawn: set[str] = set()
     for index, spec in enumerate(SOURCE_ASSETS):
         if index and delay_seconds:
             sleep(delay_seconds)
         status, headers, body = fetch_asset(spec["url"])
         _write_raw(raw_dir, spec["rawName"], body)
-        if status != 200 or not body:
-            raise HarvestIncomplete(
-                f"CZU doctoral source fetch failed: status={status} url={spec['url']}"
-            )
-        text = _extract_asset_text(spec, body, headers)
-        folded = _fold(text)
-        for token in spec.get("expectedTokens", ()):
-            if _fold(token) not in folded:
-                raise HarvestIncomplete(
-                    f"CZU doctoral source {spec['id']} omitted expected token {token!r}"
-                )
+        try:
+            text = _read_asset(spec, status, headers, body)
+        except HarvestIncomplete:
+            # A faculty takes a call down, or puts the next year's in its place
+            # (FZP and FLD, 2026-12). Once all its rounds are over, its rows are
+            # kept with no window instead of stopping all six faculties.
+            if status not in (200, 404, 410) or not _rounds_over(spec["id"], current):
+                raise
+            withdrawn.add(spec["id"])
+            continue
         content_type = next(
             (value for key, value in headers.items() if key.casefold() == "content-type"),
             "application/pdf" if spec["kind"] in {"pdf", "reviewed_scan"} else "text/html",
@@ -821,7 +852,13 @@ def harvest_catalog(
             "reviewedAt": spec.get("reviewedAt"),
             "text": text,
         }
-    return build_catalog(inventory_payload, assets, now=current)
+    if withdrawn:
+        print(
+            "::warning title=CZU doctoral calls replaced::the "
+            f"{ACADEMIC_YEAR} documents are gone, review the next year's: {', '.join(sorted(withdrawn))}",
+            flush=True,
+        )
+    return build_catalog(inventory_payload, assets, now=current, withdrawn=frozenset(withdrawn))
 
 
 def atomic_write(path: Path, payload: dict) -> None:

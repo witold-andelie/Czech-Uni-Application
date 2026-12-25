@@ -9,6 +9,7 @@ from urllib.parse import parse_qs, urlparse
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "services" / "ingestion" / "src"))
 
+import harvest_studyin_programmes as studyin  # noqa: E402
 from harvest_studyin_programmes import (  # noqa: E402
     HarvestIncomplete,
     harvest_catalog,
@@ -176,3 +177,30 @@ def test_repeated_first_page_is_rejected_as_duplicate() -> None:
         assert "duplicate" in str(exc)
     else:
         raise AssertionError("repeated first page must fail")
+
+
+def _row(item_id: str) -> dict:
+    return {
+        "id": item_id, "title": f"Programme {item_id}", "institutionName": "Univerzita", "degree": "b",
+        "studyForms": ["full-time"], "studyLanguage": "cs", "officialDirectoryUrl": f"https://studyin.gov.cz/{item_id}",
+    }
+
+
+def test_a_programme_listed_in_one_language_only_does_not_stop_the_directory() -> None:
+    """2026-12: 16 programmes of one university stood in the Czech listing only."""
+    merged, _mapping = studyin.merge_locales([_row("a")], [_row("a"), _row("cs-only")], [])
+    only = next(item for item in merged if item["id"] == "cs-only")
+    assert only["titles"] == {"en": None, "cs": "Programme cs-only"}
+    assert only["institutionNames"] == {"en": None, "cs": "Univerzita"}
+    assert only["studyForms"] == {"en": [], "cs": ["full-time"]}
+    assert len(merged) == 2
+
+
+def test_listings_that_differ_widely_are_still_an_incomplete_reading() -> None:
+    cs_rows = [_row(str(number)) for number in range(studyin.MAX_ONE_LANGUAGE_RECORDS + 2)]
+    try:
+        studyin.merge_locales(cs_rows[:1], cs_rows, [])
+    except HarvestIncomplete as exc:
+        assert "only-cs=26" in str(exc)
+    else:
+        raise AssertionError("widely different listings must fail")

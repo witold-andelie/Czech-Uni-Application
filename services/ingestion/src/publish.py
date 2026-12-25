@@ -30,6 +30,8 @@ from publication_contract import (
     REQUIRED_FILES,
     VERSION_RE,
     ValidationResult,
+    baseline_institution_ids,
+    job_record_errors,
     safe_relative_path,
     sha256_file,
     snapshot_file,
@@ -52,6 +54,9 @@ LOCK_ORDER = ("work/runs/refresh.lock", "data/published/.publish.lock")
 # Publication requires a recent confirmed row for every job entering the snapshot.
 LIVE_EVIDENCE = LIVE_EVIDENCE_DEFAULT
 LIVE_EVIDENCE_MAX_AGE_DAYS = 7
+# More approved records than this (or than 2% of them) failing the contract is a
+# broken rule or parser, and the publication fails instead of withholding them.
+CONTRACT_WITHHOLDING_LIMIT = 5
 
 # Compatibility name for diagnostics. The legacy mirror is no longer read,
 # written, or switched by the publication pipeline.
@@ -204,6 +209,12 @@ def _select_approved_jobs(
         str(item.get("id")): withheld_reasons(item, f"research job {item.get('id')}")
         for item in approved
     }
+    # A record the snapshot contract refuses is withheld like any other, with the
+    # contract's own reason: one bad field once failed CI, the refresh commit,
+    # auto-review and the link merge at once (2026-10-10, 11-25, 12-22).
+    refused = _contract_refusals(staging_root, payload, approved, research_path)
+    for ident, reasons in refused.items():
+        blocked[ident] = blocked[ident] + reasons
     unverified: dict[str, str] = {}
     evidence_payload = load_evidence(evidence_path)
     if evidence_payload:
@@ -256,6 +267,15 @@ def _select_approved_jobs(
             "SELECTION_EMPTY: every approved record was withheld, so this candidate set would publish an "
             "empty research library; see publicationSelection.withheld for the recorded reasons"
         )
+    # Withholding covers single bad records, never a broken rule or parser.
+    broken = [ident for ident in refused if ident not in unverified]
+    limit = max(CONTRACT_WITHHOLDING_LIMIT, len(approved) // 50)
+    if len(broken) > limit:
+        errors.append(
+            f"CONTRACT_WITHHELD_TOO_MANY: {len(broken)} approved records fail the publication contract "
+            f"(limit {limit}); a rule or a parser is broken"
+        )
+        errors.extend(refused[ident][0] for ident in broken)
     payload["jobs"] = publishable
     # Employers that are public research institutions, not universities, travel
     # with the jobs that name them (official v. v. i. register records).
@@ -289,9 +309,9 @@ def _select_approved_jobs(
             "that the vacancy does not state pay; the paid-only views keep their own "
             "confirmed-pay requirement. docs/CRAWLING_RULES.md still requires a fresh "
             "per-item live verification of the record's own title: a record whose "
-            "official page no longer verifies it is withheld here by id and reason "
-            "instead of failing the publication, and withholding is never a claim that "
-            "the vacancy is closed."
+            "official page no longer verifies it, or that fails the publication contract, "
+            "is withheld here by id and reason instead of failing the publication, and "
+            "withholding is never a claim that the vacancy is closed."
         ),
     }
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -307,7 +327,43 @@ def _select_approved_jobs(
             if item.get("liveEvidence"):
                 short.append(str(item["liveEvidence"]).removeprefix("no live verification within "))
             print(f"  - {ident}: {'; '.join(short)}", file=sys.stderr)
+    for ident in broken:
+        # A yellow annotation on the GitHub run: published without it, still to be fixed.
+        print(f"::warning title=Withheld by the publication contract::{'; '.join(refused[ident])}", flush=True)
     return excluded_ids, errors
+
+
+def _contract_refusals(
+    staging_root: Path,
+    payload: dict,
+    approved: list[dict],
+    research_path: Path,
+) -> dict[str, list[str]]:
+    """Approved records the snapshot contract refuses, with its reasons."""
+    baseline_path = staging_root / "msmt-hei-baseline.json"
+    if not baseline_path.is_file():
+        return {}
+    institution_ids = baseline_institution_ids(json.loads(baseline_path.read_text(encoding="utf-8")))
+    employers = {str(item.get("employerId")) for item in approved}
+    research = _research_employers(research_path, employers) or [
+        item for item in payload.get("researchEmployers") or []
+        if isinstance(item, dict) and item.get("id") in employers
+    ]
+    windows = [item for item in payload.get("windows") or [] if isinstance(item, dict)]
+    evidence = [item for item in payload.get("evidence") or [] if isinstance(item, dict)]
+    refused: dict[str, list[str]] = {}
+    for item in approved:
+        ident = str(item.get("id"))
+        errors = job_record_errors(
+            item,
+            institution_ids=institution_ids,
+            research_employers=research,
+            windows=windows,
+            evidence=evidence,
+        )
+        if errors:
+            refused[ident] = [error if ident in error else f"research job {ident}: {error}" for error in errors]
+    return refused
 
 
 def _prepare_candidate(source_dir: Path, staging_root: Path) -> tuple[ValidationResult, dict | None]:

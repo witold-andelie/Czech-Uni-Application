@@ -34,6 +34,8 @@ AJAX_URL = f"{BASE_URL}/ajax/programsearch/applyfilter"
 SWITCH_PAGE_URL = f"{BASE_URL}/ajax/programsearch/switchpage"
 DIRECTORY_URL = f"{BASE_URL}/study-programmes/"
 PAGE_SIZE = 1000
+# Programmes listed in only one language that are still a complete reading (or 1%).
+MAX_ONE_LANGUAGE_RECORDS = 25
 REQUEST_DELAY_SECONDS = 1.0
 UA = "CzechUniApplyHarvest/0.2 (offline ingestion; official-source verification)"
 
@@ -354,37 +356,45 @@ def _baseline_index(institutions: list[dict]) -> dict[str, str]:
 def merge_locales(en_rows: list[dict], cs_rows: list[dict], institutions: list[dict]) -> tuple[list[dict], dict]:
     en_by_id = {item["id"]: item for item in en_rows}
     cs_by_id = {item["id"]: item for item in cs_rows}
-    if set(en_by_id) != set(cs_by_id):
-        only_en = sorted(set(en_by_id) - set(cs_by_id))
-        only_cs = sorted(set(cs_by_id) - set(en_by_id))
+    # The portal lists some programmes in one language only (2026-12: 16 of the
+    # University of South Bohemia's, Czech listing only), and one such record
+    # once stopped the whole directory. A few are kept with the other language
+    # left empty; many mean a listing was not read whole.
+    one_sided = set(en_by_id) ^ set(cs_by_id)
+    total = len(set(en_by_id) | set(cs_by_id))
+    if len(one_sided) > max(MAX_ONE_LANGUAGE_RECORDS, total // 100):
+        only_en = len(set(en_by_id) - set(cs_by_id))
         raise HarvestIncomplete(
-            f"Study in Czechia locale UUID sets differ: only-en={len(only_en)}, only-cs={len(only_cs)}"
+            f"Study in Czechia locale UUID sets differ: only-en={only_en}, only-cs={len(one_sided) - only_en}"
         )
     baseline = _baseline_index(institutions)
     merged: list[dict] = []
     unmapped: dict[str, int] = {}
-    for item_id in sorted(en_by_id):
-        en = en_by_id[item_id]
-        cs = cs_by_id[item_id]
-        institution_id = baseline.get(_normalize(cs["institutionName"]))
+    for item_id in sorted(set(en_by_id) | set(cs_by_id)):
+        en = en_by_id.get(item_id)
+        cs = cs_by_id.get(item_id)
+        first = en or cs
+        second = cs or en
+        institution_name = second["institutionName"]
+        institution_id = baseline.get(_normalize(institution_name))
         if institution_id is None:
-            unmapped[cs["institutionName"]] = unmapped.get(cs["institutionName"], 0) + 1
+            unmapped[institution_name] = unmapped.get(institution_name, 0) + 1
         merged.append(
             {
                 "id": item_id,
                 "institutionId": institution_id,
-                "institutionNames": {"en": en["institutionName"], "cs": cs["institutionName"]},
-                "facultyNames": {"en": en.get("facultyName"), "cs": cs.get("facultyName")},
-                "titles": {"en": en["title"], "cs": cs["title"]},
-                "city": en.get("city") or cs.get("city"),
-                "degree": en["degree"] if en["degree"] != "unknown" else cs["degree"],
-                "studyForms": {"en": en["studyForms"], "cs": cs["studyForms"]},
-                "fields": {"en": en.get("field"), "cs": cs.get("field")},
-                "studyLanguage": en["studyLanguage"] if en["studyLanguage"] != "und" else cs["studyLanguage"],
-                "durationYears": en.get("durationYears") or cs.get("durationYears"),
-                "credits": en.get("credits") if en.get("credits") is not None else cs.get("credits"),
-                "tuition": en.get("tuition") or cs.get("tuition"),
-                "officialDirectoryUrl": en["officialDirectoryUrl"],
+                "institutionNames": {"en": en and en["institutionName"], "cs": cs and cs["institutionName"]},
+                "facultyNames": {"en": en and en.get("facultyName"), "cs": cs and cs.get("facultyName")},
+                "titles": {"en": en and en["title"], "cs": cs and cs["title"]},
+                "city": first.get("city") or second.get("city"),
+                "degree": first["degree"] if first["degree"] != "unknown" else second["degree"],
+                "studyForms": {"en": en["studyForms"] if en else [], "cs": cs["studyForms"] if cs else []},
+                "fields": {"en": en and en.get("field"), "cs": cs and cs.get("field")},
+                "studyLanguage": first["studyLanguage"] if first["studyLanguage"] != "und" else second["studyLanguage"],
+                "durationYears": first.get("durationYears") or second.get("durationYears"),
+                "credits": first.get("credits") if first.get("credits") is not None else second.get("credits"),
+                "tuition": first.get("tuition") or second.get("tuition"),
+                "officialDirectoryUrl": first["officialDirectoryUrl"],
                 "sourceStableId": item_id,
             }
         )

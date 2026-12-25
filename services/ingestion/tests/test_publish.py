@@ -212,11 +212,14 @@ def test_force_cannot_activate_rejected_candidate(tmp_path: Path) -> None:
     }
     (published / "current.json").write_text(json.dumps(pointer), encoding="utf-8")
 
-    def break_approved_job(payload: dict) -> None:
-        approved = next(job for job in payload["jobs"] if job.get("publicationStatus") == "approved")
-        approved["applicationUrl"] = "data:text/html,unsafe"
+    # One bad record is withheld (test_publication_withholding.py); every record
+    # failing is a broken rule or parser, and nothing may be activated.
+    def break_approved_jobs(payload: dict) -> None:
+        for job in payload["jobs"]:
+            if job.get("publicationStatus") == "approved":
+                job["applicationUrl"] = "data:text/html,unsafe"
 
-    rewrite(sources / "browse" / "nine-hei-jobs.json", break_approved_job)
+    rewrite(sources / "browse" / "nine-hei-jobs.json", break_approved_jobs)
     before = (published / "current.json").read_bytes()
     with pytest.raises(publish.PublicationRejected):
         publish.publish_snapshot("v2099-01-01.1", force=True, sources_dir=sources, published_dir=published)

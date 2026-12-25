@@ -874,6 +874,39 @@ def _validate_jobs(
     return len(job_ids)
 
 
+def job_record_errors(
+    job: dict[str, Any],
+    *,
+    institution_ids: set[str],
+    research_employers: list[dict[str, Any]],
+    windows: list[dict[str, Any]],
+    evidence: list[dict[str, Any]],
+) -> list[str]:
+    """The contract errors this one record would add to a snapshot.
+
+    The snapshot's own checks, run over the record alone, so selection can
+    withhold it and name why instead of the whole publication failing.
+    """
+    ident = job.get("id")
+    data: dict[str, Any] = {
+        "jobs": [job],
+        "windows": [item for item in windows if item.get("ownerId") == ident],
+        "evidence": [item for item in evidence if item.get("id") == f"ev-{ident}"],
+        "counts": {"jobs": 1, "skipped": 0},
+        "skipped": [],
+    }
+    employers = [item for item in research_employers if item.get("id") == job.get("employerId")]
+    if employers:
+        data["researchEmployers"] = employers
+    errors: list[str] = []
+    _validate_jobs(data, institution_ids, errors)
+    return errors
+
+
+def baseline_institution_ids(data: dict[str, Any]) -> set[str]:
+    return _validate_baseline(data, [])
+
+
 def _validate_coordinates(data: dict[str, Any], institution_ids: set[str], errors: list[str]) -> int:
     rows = data.get("institutions")
     ids = _unique_ids(rows, "institution coordinates", errors, key="institutionId")
