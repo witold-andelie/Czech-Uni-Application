@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "note": "Automatic reviews (owner decision 2026-10-02); written by auto_review.py only where no human review matches.",
   "reviews": {
-    "job-11000-202612-ap1-lfpl-he-152": {
-      "sourceHash": "sha256:936e231a94e515e5b668d8ecda68224276033ef6c197ef1f2fa457bf9d6de222",
-      "evidenceHash": "sha256:936e231a94e515e5b668d8ecda68224276033ef6c197ef1f2fa457bf9d6de222",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-19-job-11000-202612-ap1-lfpl-he-152",
-      "reviewedAt": "2026-12-19T09:49:55Z",
-      "reviewedOriginalText": "Assistant at the Department of Histology and Embryology, Faculty of Medicine in Pilsen, Charles University",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
-      "title": {
-        "zh-CN": "普利森医学院组织学与胚胎学系助理，查尔斯大学",
-        "en": "Assistant at the Department of Histology and Embryology, Faculty of Medicine in Pilsen, Charles University",
-        "cs": "Asistent na katedře histologie a embryologie, Fakulta lékařská v Plzni, Univerzita Karlova"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:ab09bd775f2d730c97e0823c190bceea19c05cb503d12f9dfb3f49da8a60ddec"
-        },
-        "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:127598460f0a02354e154e560035248ccd489818893b6434dfd19ad647d8a41f"
-        },
-        "cs": {
-          "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:06ea81e11e72737796980e201c288cc49b07b0e6c7add1d7bad19b0ea32f804c"
-        }
-      },
-      "factHash": "sha256:94555cc66e3c5df599fd21c783a28d93ab58c79676f77c3f0ed8f3604fcb7da9"
-    },
     "job-11000-202612-ap3-lfpl-kzm-153": {
       "sourceHash": "sha256:0bd576bb77635fadf694a5d9cef5a2c62985935a30d41eb17da39a1d0d45fdc9",
       "evidenceHash": "sha256:0bd576bb77635fadf694a5d9cef5a2c62985935a30d41eb17da39a1d0d45fdc9",
@@ -71,41 +36,6 @@
         }
       },
       "factHash": "sha256:05a0a0cc3bdac4d8da393676cdab0303aabaefeb7ea2628c3cafdb2ba9dd3702"
-    },
-    "job-11000-202612-ved-lfpl-dvk-151": {
-      "sourceHash": "sha256:4d198b12b82a362261bdc299a041963c6cf0ff0e2dc9a0766128539dc12e64ec",
-      "evidenceHash": "sha256:4d198b12b82a362261bdc299a041963c6cf0ff0e2dc9a0766128539dc12e64ec",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-19-job-11000-202612-ved-lfpl-dvk-151",
-      "reviewedAt": "2026-12-19T09:49:55Z",
-      "reviewedOriginalText": "Head of the Department of Dermatovenereology",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
-      "title": {
-        "zh-CN": "皮肤性病学系主任",
-        "en": "Head of the Department of Dermatovenereology",
-        "cs": "Zástupce pro katedru dermatovenerologie"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:be8389d4cf1835db4894dbd4b899476266fcfc7bb783e84fef1ab1d92d9d6f03"
-        },
-        "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:bb28ba8e23c0cc10a46b2da37809798a9163b340ac2e2527e556c9ecfb4edd20"
-        },
-        "cs": {
-          "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:4cc5926b1975345814df1034f4464308938f4ecf2aeae240247ba759561cfb82"
-        }
-      },
-      "factHash": "sha256:da544d39472b949baf95d32344386721f297c1b07e33c516ab0c96b0198ed1e1"
     },
     "job-11000-202612-ved-p-f-4200-146": {
       "sourceHash": "sha256:31db56c6c5696feb9d31c03b35c2650d36953076be26215792150ae12406937d",
@@ -143,14 +73,14 @@
       "factHash": "sha256:9a67c4c1983684b7a07bc54119cc502766a08bea2b4bbf02d393b09262a4b831"
     },
     "job-11000-202701-ap1-lfpl-usm-154": {
-      "sourceHash": "sha256:da67dbd65b6243247e8b749e3a547d280d48404e73170201c9edbc071e5de60c",
-      "evidenceHash": "sha256:da67dbd65b6243247e8b749e3a547d280d48404e73170201c9edbc071e5de60c",
+      "sourceHash": "sha256:1474aa1a1aebb46d4c478a66e0d077c183c4c0ad18556875dae544bf170e8083",
+      "evidenceHash": "sha256:1474aa1a1aebb46d4c478a66e0d077c183c4c0ad18556875dae544bf170e8083",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-19-job-11000-202701-ap1-lfpl-usm-154",
-      "reviewedAt": "2026-12-19T09:49:55Z",
+      "reviewEventId": "auto-2026-12-28-job-11000-202701-ap1-lfpl-usm-154",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Assistant at the Institute of Sports Medicine and Active Health",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -161,21 +91,21 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:ca6452689dc01ef5a575ff027f8cb74ca9168a165061e258bdcb317ecb3ba757"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-19T09:49:55Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:b8b53a548b8857e62aa2c62e1e4cc6da7695a0baf4abc40953079e53acb49d9b"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:601c9d6a1a892739c54e73e8097a01637845be6764a8a3a8f12cd5f15c5e8809"
         }
       },
-      "factHash": "sha256:d1d17c77b7e44f190e2722792d9d1f9a4308fcbd90d9dd900c45789475e89911"
+      "factHash": "sha256:263179c3d725928f3232d013186f6ad888e5faf96b2ab4d765e511195a345318"
     },
     "job-11000-202701-ap2-ff-kps-148": {
       "sourceHash": "sha256:98215d8e3ab3240ade4b17cf3e3cc4dc8ecaa86561176bf6c3178639485a2876",
@@ -282,6 +212,76 @@
       },
       "factHash": "sha256:55291139ddbd010ef4c942f74df362e8ae116c8fa9a4693c02f067da827ff67f"
     },
+    "job-11000-202701-vp2-faf-hk-kskf-158": {
+      "sourceHash": "sha256:9147ec4435b3249d041e3e7a18866d28283d5e76b5945fe996ffc223553eb335",
+      "evidenceHash": "sha256:9147ec4435b3249d041e3e7a18866d28283d5e76b5945fe996ffc223553eb335",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-11000-202701-vp2-faf-hk-kskf-158",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "FaF_VZ4_75: Researcher (junior), 0,1 FTE (project NETPHARM)",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "FaF_VZ4_75: 研究员（初级），0.1 工作量（项目 NETPHARM）",
+        "en": "FaF_VZ4_75: Researcher (junior), 0,1 FTE (project NETPHARM)",
+        "cs": "FaF_VZ4_75: Výzkumný pracovník (junior), 0,1 FTE (projekt NETPHARM)"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:bdea26af915e5bbeaa39aeb6ba14950f99314111456e48128850eb087bfd22d8"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:4ccddb88332c321708e8574fa9711b3748079ecce08bf0d357bee72f3635f2d5"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:89a809f2b80eefb0f612558405f3dd655ae882b731d82ee1678c2c82424503cb"
+        }
+      },
+      "factHash": "sha256:efec5464097d910302bdcf618ae603aa08b483ce432dbf1d89ed0f9a2764a994"
+    },
+    "job-11000-202702-vp2-mff-ka-155": {
+      "sourceHash": "sha256:0e904e871e44225eb5704d13b1ecdc9f621ba45126e89bfdf7fdced799daad99",
+      "evidenceHash": "sha256:0e904e871e44225eb5704d13b1ecdc9f621ba45126e89bfdf7fdced799daad99",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-11000-202702-vp2-mff-ka-155",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Postdoctoral position in Number Theory",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "数论博士后职位",
+        "en": "Postdoctoral position in Number Theory",
+        "cs": "Postdoktorandská pozice v teorii čísel"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:134ed439ea9e464aeb662c05456895ac70b122b9284a0ebe77002ad2aa8bfafe"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:ed86a1fbd0e81c63b329686805a5aabc394d3ea466c75155637633b661d4e8a1"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:885f3a974e7393ed91e3d75c20af7bf35cbcf0d810d9bec301e8a274e9291db4"
+        }
+      },
+      "factHash": "sha256:0099945d24c768b80a6a1d9720ea81358e60cfd9f787cec504bffe831382c159"
+    },
     "job-12000-1b581f1a9cbb": {
       "sourceHash": "sha256:7166d8dba5bc49b9977a6e3105a37d33db12ee6fb964fb546e919d27b8d46fff",
       "evidenceHash": "sha256:7166d8dba5bc49b9977a6e3105a37d33db12ee6fb964fb546e919d27b8d46fff",
@@ -387,40 +387,40 @@
       },
       "factHash": "sha256:ddd9df7c2c45e0009e9fcf7c865455ac0a89f180b337de1b67a752a85bad2912"
     },
-    "job-12000-6175f3c0427c": {
-      "sourceHash": "sha256:9bdba519c625200ad034fda3b7121e4784ecd67faeaffac6c74f8e738678ba96",
-      "evidenceHash": "sha256:9bdba519c625200ad034fda3b7121e4784ecd67faeaffac6c74f8e738678ba96",
+    "job-12000-62c80805f63b": {
+      "sourceHash": "sha256:9d7f8d72f732ddaf89a8150fdd7a92a0a06da6c893167fca0d18110ba429a214",
+      "evidenceHash": "sha256:9d7f8d72f732ddaf89a8150fdd7a92a0a06da6c893167fca0d18110ba429a214",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-16-job-12000-6175f3c0427c",
-      "reviewedAt": "2026-12-16T15:16:49Z",
-      "reviewedOriginalText": "PhD position in Bird Migration and Breeding Ecology (PRF JU)",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "reviewEventId": "auto-2026-12-28-job-12000-62c80805f63b",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Technik/technička provozu sportovní haly (PF JU)",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
-        "zh-CN": "鸟类迁徙与繁殖生态学博士职位（PRF JU）",
-        "en": "PhD position in Bird Migration and Breeding Ecology (PRF JU)",
-        "cs": "Doktorská pozice v oblasti migračních a rojnicových ekologií ptactva (PRF JU)"
+        "zh-CN": "体育大厅运营技术员（PF JU）",
+        "en": "Technician of Sports Hall Operation (PF JU)",
+        "cs": "Technik/technička provozu sportovní haly (PF JU)"
       },
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:aaaf35043c017e98da818ff3812cc3eb911cb02326f55d395c1c4ce80e0484de"
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:d68d1abf152bcb7fe61c7c6b4aeb43325a3f3cf82fa2cb812a92e720962d3079"
         },
         "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:6a8e03273d48fc36792283553e0b98f40f7ce8d18a802347baa10aa85c68dd93"
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:6be712797b69ccf6efa3f83e751abc0dc87242625846ebeea4d33b512708c56f"
         },
         "cs": {
-          "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:f86904867304f2b3a01a5294254f1f57c00642dfbb1ec91cf43a4838e2c64119"
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:7f2c32f8eaa8a53f5dae029d51f849a8f012a9fc4e78cc343875286e779e2300"
         }
       },
-      "factHash": "sha256:42079a384db84874fb02a09835f45906dcd03dbb5b97140b8841304af1fada76"
+      "factHash": "sha256:a989bef8f3fcbe25af56a683d56d1e3f2ecd4d6981c62d48e5e24451a2a9a821"
     },
     "job-12000-782079efd063": {
       "sourceHash": "sha256:9d167c8ffa5d3c175fe6119540b044f8daa2d52d34b0aa2c6c53fcda201b576c",
@@ -456,6 +456,41 @@
         }
       },
       "factHash": "sha256:50552dc63231a765f851e351294176088dca756e60b118f4d6351422ed3dad10"
+    },
+    "job-12000-86a50c3445e5": {
+      "sourceHash": "sha256:9bdba519c625200ad034fda3b7121e4784ecd67faeaffac6c74f8e738678ba96",
+      "evidenceHash": "sha256:9bdba519c625200ad034fda3b7121e4784ecd67faeaffac6c74f8e738678ba96",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-12000-86a50c3445e5",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "PhD position in Bird Migration and Breeding Ecology (PRF JU)",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "鸟类迁徙与繁殖生态学博士职位（PRF JU）",
+        "en": "PhD position in Bird Migration and Breeding Ecology (PRF JU)",
+        "cs": "Doktorská pozice v oblasti migračních a rojnicových ekologií ptactva (PRF JU)"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:aaaf35043c017e98da818ff3812cc3eb911cb02326f55d395c1c4ce80e0484de"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:6a8e03273d48fc36792283553e0b98f40f7ce8d18a802347baa10aa85c68dd93"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:f86904867304f2b3a01a5294254f1f57c00642dfbb1ec91cf43a4838e2c64119"
+        }
+      },
+      "factHash": "sha256:7065826a51af26a4f2a1c4bb273f762c7d10699bda1b93a4e971da936a9e079a"
     },
     "job-12000-932b0305764a": {
       "sourceHash": "sha256:6100ba2da19192415b26b534b3989ad2cac42f36be3122671603c1265afb4f37",
@@ -737,15 +772,50 @@
       },
       "factHash": "sha256:13b38f5a15b5af485b5a72630a2ed602845b139cc6c26d95787e419e87f3b17c"
     },
-    "job-14000-81817": {
-      "sourceHash": "sha256:64e7d11f3b86a5e1eca24b51e02c4caa0a4dea6f7e64c118f3a940ee73cacf34",
-      "evidenceHash": "sha256:64e7d11f3b86a5e1eca24b51e02c4caa0a4dea6f7e64c118f3a940ee73cacf34",
+    "job-14000-81369": {
+      "sourceHash": "sha256:4eb0b5b639dd945c7a6bd291bd6c4673a43dfa4b156efbc63c5445f81273c4c3",
+      "evidenceHash": "sha256:4eb0b5b639dd945c7a6bd291bd6c4673a43dfa4b156efbc63c5445f81273c4c3",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-11-22-job-14000-81817",
-      "reviewedAt": "2026-11-22T11:36:30Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-81369",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "PhD Candidate: How do viruses hijack the cell's protein factory",
+      "reviewNote": "Automatic review: facts re-bound to the current extraction; titles carried from the human review of the same official title.",
+      "title": {
+        "zh-CN": "博士生：病毒如何劫持细胞的蛋白质工厂（CEITEC）",
+        "en": "PhD Candidate: How do viruses hijack the cell's protein factory",
+        "cs": "Doktorand/ka: Jak viry ovládají proteinovou továrnu buňky (CEITEC MU)"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:96029017908cbff9201072116167118dcdb43d23c775798e8b4521e41333e052"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:6a26abd93f42e59c81d9c5917369efa7ab79d49093eec1013a5cbb11b9a68146"
+        },
+        "cs": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:731bb1ab9844d125637ca68c9e1a3b646a6b9838585f1129f74c1be09c6983e4"
+        }
+      },
+      "factHash": "sha256:4da6dcd61b4d9d1f265305b237c0c4385dfac4c3e10d66bd300c73191e129f6d"
+    },
+    "job-14000-81817": {
+      "sourceHash": "sha256:9a69a330e87849bc460c69a90128e6abe300b906a34dedba11c831a41301d1e7",
+      "evidenceHash": "sha256:9a69a330e87849bc460c69a90128e6abe300b906a34dedba11c831a41301d1e7",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-14000-81817",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Assistant Professor with focus on computational linguistics",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -756,31 +826,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:2558bba31bb717379ae69eaeb1e47765fe977c66e2fc46814b7d53351f64aeb9"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:454b49b682b0ee6e4b91acdbfeadf49b2af2d4d01884973043bbf6f3141e3187"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:0311576447571dc47c740b03ebd1d041f2f6dd45f43ac7bf23243f380303dffb"
         }
       },
       "factHash": "sha256:64b7bfb8c91cc0ccdf64bfca10e861f2b00ff032bfeb761dbd73b4019afa3241"
     },
     "job-14000-81819": {
-      "sourceHash": "sha256:e272528ceca88b2e5454c38e833e4feeb5e57e9e8cfa43faa06be375d448afca",
-      "evidenceHash": "sha256:e272528ceca88b2e5454c38e833e4feeb5e57e9e8cfa43faa06be375d448afca",
+      "sourceHash": "sha256:f57176216ab5e342b2b930387d367f34625932403cfd49f0f9991dd5564e0c6f",
+      "evidenceHash": "sha256:f57176216ab5e342b2b930387d367f34625932403cfd49f0f9991dd5564e0c6f",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-11-22-job-14000-81819",
-      "reviewedAt": "2026-11-22T11:36:30Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-81819",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "JUNIOR RESEARCH GROUP LEADER IN LIFE SCIENCES",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -791,31 +861,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:43a70a9874d2feefaa1126d45820ed5f8d2f1a0c293f45690b6c9913b9a63870"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:b61080352db35de20509aaa4e5032af957752cbae4ce559a1573ef7c68bd252b"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:185d3a64674fa15b0eb19f2dd1885e3690280d9e46e7097c6c79f455c57c3a92"
         }
       },
-      "factHash": "sha256:b43e0c8dc621cfd732d63b5b54406884ea10a5577ecb2afc19e6170be4a29136"
+      "factHash": "sha256:b3aa38115a2652f91a1edd837d6bc89e611f1b502a86ebd81ecceab230bc04fd"
     },
     "job-14000-81933": {
-      "sourceHash": "sha256:f96f12fbe6d1cdca0e094c4dc27c2a19d1a8bd14a77324655e9b2b7acf7aaf82",
-      "evidenceHash": "sha256:f96f12fbe6d1cdca0e094c4dc27c2a19d1a8bd14a77324655e9b2b7acf7aaf82",
+      "sourceHash": "sha256:1398680464affe6743f921ea8d44e66dae60757ad563f07c7526b647d961f961",
+      "evidenceHash": "sha256:1398680464affe6743f921ea8d44e66dae60757ad563f07c7526b647d961f961",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-16-job-14000-81933",
-      "reviewedAt": "2026-12-16T15:16:49Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-81933",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Assistant Professor in Empirical Microeconomics (tenure track)",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -826,31 +896,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:df91a175f1f2de36819e595f13c7006db31efc290ffd346f2127cf98c03faea4"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:e1ea1b9ee3e1f7893178d1c94c6d8e68264ce2587ae5dc79c3b02bf8732ccd0d"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:b80610d2117edc9ec9a1a9bffb7d52a26a12a5abe9273014ef4e41f50ca0c1d8"
         }
       },
       "factHash": "sha256:215f6ee3f404ae1ced4a50d51c26e7be7c8add3efd38902a87e40a60925c8479"
     },
     "job-14000-81956": {
-      "sourceHash": "sha256:f58c42c93e7d171da76445fea5425be8ffbce756a77f21e1057d537a38b73469",
-      "evidenceHash": "sha256:f58c42c93e7d171da76445fea5425be8ffbce756a77f21e1057d537a38b73469",
+      "sourceHash": "sha256:9a4274662fce5b8d181cec9517ffff6325ba61e17616b5adaa13cdbf8dff82e4",
+      "evidenceHash": "sha256:9a4274662fce5b8d181cec9517ffff6325ba61e17616b5adaa13cdbf8dff82e4",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-11-22-job-14000-81956",
-      "reviewedAt": "2026-11-22T11:36:30Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-81956",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Uncovering the Electronic Origins of Magnetic Resonance PhD Position in Theoretical Chemistry",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -861,31 +931,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:8d85a408a331ca2ffe25fd1a10693b528e0f7d35d0ae75efa026e48f23181fce"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:7a94d2db2e65ce9c80510e62a2aee00f45a776dfcf16402ef081acd1f357b330"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:cd5193d9be5b24975a2bc9a8a88aefcb1fb6805f2b649f57a5c86cd52897fbb1"
         }
       },
       "factHash": "sha256:1cf3959519ab7900e07816aa71f471129370970509f007b1f8a9d7b1dea1bee5"
     },
     "job-14000-81973": {
-      "sourceHash": "sha256:1cc65cdece94ad889c1051a094d07bb379fe82469592f36c5aad6fedc07880d3",
-      "evidenceHash": "sha256:1cc65cdece94ad889c1051a094d07bb379fe82469592f36c5aad6fedc07880d3",
+      "sourceHash": "sha256:231b2d5b0cfd20031c775f216ea11108658ddf6b9bcce8d2b09fd7f9a079e29f",
+      "evidenceHash": "sha256:231b2d5b0cfd20031c775f216ea11108658ddf6b9bcce8d2b09fd7f9a079e29f",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-11-22-job-14000-81973",
-      "reviewedAt": "2026-11-22T11:36:30Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-81973",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Postdoctoral Researcher in Protein Biochemistry of Plant Epigenetic Regulators",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -896,31 +966,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:905d4c156ad7eddca018ad893859caf12a3e99f9be6c28276e3d9e8cb65fc82f"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:b1d6befb15b96052644bd60b82870fb641ccf8d7abbe1bfd2c999d735967a24b"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:c3cbdca002f52056cb433791d5c15e728f3b028aa1b8714c9fef9c8b378852ce"
         }
       },
       "factHash": "sha256:b763bbcde01457461828bc1bb626712eb4236ae97a9694bd7c8007e072738cb6"
     },
     "job-14000-81974": {
-      "sourceHash": "sha256:2d906a57d573c8d898332ec1beb6e792c1f7ff1992c75e2d5ad41550c4a58ed0",
-      "evidenceHash": "sha256:2d906a57d573c8d898332ec1beb6e792c1f7ff1992c75e2d5ad41550c4a58ed0",
+      "sourceHash": "sha256:7cc286709c919740e9db03ad630fe17b406e3eb79ef300b37da052c957d514ee",
+      "evidenceHash": "sha256:7cc286709c919740e9db03ad630fe17b406e3eb79ef300b37da052c957d514ee",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-11-22-job-14000-81974",
-      "reviewedAt": "2026-11-22T11:36:30Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-81974",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "PhD candidate in Molecular Epigenetics in Plant Vernalization",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -931,31 +1001,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:e328b5f56ffa901e2fcac61272a10526e3ae4b7e0fb397bf95c000c8a4a3fc58"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:449778d9a464aafdef357edc4782aab6fc77e4641eeec5c796d6a14f855a5c14"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:235e0ed2ee3272970fef7b060535bd0d89d782f84d667ed4815e25c2f024fa17"
         }
       },
       "factHash": "sha256:6acf442756d7ffa08fd1bc572874c5e6ad5cea66799d85a79ca271feb28fb9fc"
     },
     "job-14000-81975": {
-      "sourceHash": "sha256:8164453dbdfaa6326b89a6078193c8bcfa7897e55e07748b8d365a3474f4b829",
-      "evidenceHash": "sha256:8164453dbdfaa6326b89a6078193c8bcfa7897e55e07748b8d365a3474f4b829",
+      "sourceHash": "sha256:79782c3cd446441d580522758b803737d6179267981e8d5c89ea9359c8dbfa42",
+      "evidenceHash": "sha256:79782c3cd446441d580522758b803737d6179267981e8d5c89ea9359c8dbfa42",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-11-22-job-14000-81975",
-      "reviewedAt": "2026-11-22T11:36:30Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-81975",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Postdoctoral Fellow in lipid nanoparticles in drug delivery",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -966,31 +1036,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:0085ec28552aa93856d931fea7e0cc9b0e81604bd6ddea52585fe9f4691a1eed"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:fe472db35d9c0d3060433a29abeb02aae9208806c87885c0d8f8d814d46fa366"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-11-22T11:36:30Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:7e0021800827fd5198f62620af5c81be923b519872921e39919e68ec6dcdff8f"
         }
       },
       "factHash": "sha256:d9954caf74fb923ef98b9be571da5b467778d0718fb23a26c32b3fd1e527a79e"
     },
     "job-14000-82074": {
-      "sourceHash": "sha256:f0eed74bb733173e49aecfe81f8cad074c6db0cf9e8b07bedaf2f84e8176da1e",
-      "evidenceHash": "sha256:f0eed74bb733173e49aecfe81f8cad074c6db0cf9e8b07bedaf2f84e8176da1e",
+      "sourceHash": "sha256:45de75213be922d3832edab3959d3785f2956f24d4725577d6f12281ae59b4cc",
+      "evidenceHash": "sha256:45de75213be922d3832edab3959d3785f2956f24d4725577d6f12281ae59b4cc",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82074",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82074",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "POSTDOC POSITION in Stem Cell Biology and Vision Research",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1001,31 +1071,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:53289dbfe487d089c5094f651785f497d899b9c36fa6286e01c5fd4be8f26775"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:8d2fb2fe17c54244e4c58976d6d4cbf70233831ddc7fa3701a33864823f304e2"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:67886643c7f4056f0a3dcd8cd993872a34b69dc941f4122aa3bf37115a45feb0"
         }
       },
       "factHash": "sha256:27d90684a0e2d5f84d552f269a3a4914577a0d62ca8ddc7ea09dc6b5bb5a6764"
     },
     "job-14000-82075": {
-      "sourceHash": "sha256:3227946efd3e69ca460b507406473287662bf1642493cb0754a3cfdca6f8f6a2",
-      "evidenceHash": "sha256:3227946efd3e69ca460b507406473287662bf1642493cb0754a3cfdca6f8f6a2",
+      "sourceHash": "sha256:822cbb2ca15035c8d6dfbfe7770cb09a011dcc3716ae4cf7cf356f186f6a23c0",
+      "evidenceHash": "sha256:822cbb2ca15035c8d6dfbfe7770cb09a011dcc3716ae4cf7cf356f186f6a23c0",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82075",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82075",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "POSTDOC POSITION in Stem Cell Neurobiology Research",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1036,31 +1106,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:7d60e6fea647be06619580839c39893e3ee19b58cb93c72fba20e768707e21db"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:f63097fc5fb6a023bfcbc003bb4b90863bd36bca7265f41fa1fdad6a6ad9cc4f"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:41d78e99f686038065a12d0bac6a2acaf8c13ca9cd9f706f5fab1c0e3201955c"
         }
       },
       "factHash": "sha256:3abfc0ee8d5687685ed1955fde3e94d275ca81b35954b1915ba2f84e0ccc4504"
     },
     "job-14000-82076": {
-      "sourceHash": "sha256:bdbbfa1ebb09a330cce3979517218c5a6e36f45d72634a04b5343e2981c06294",
-      "evidenceHash": "sha256:bdbbfa1ebb09a330cce3979517218c5a6e36f45d72634a04b5343e2981c06294",
+      "sourceHash": "sha256:4b4fbca0b8f3143d3db91d90b8205cc10ab5f1da431e2715e0725b42114410f8",
+      "evidenceHash": "sha256:4b4fbca0b8f3143d3db91d90b8205cc10ab5f1da431e2715e0725b42114410f8",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82076",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82076",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "POSTDOC POSITION in Primary Cilia Biology",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1071,31 +1141,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:9528b6b8498c4cb223e3287ef3513a4b79317ef5fb1f74a884c475f232dd809f"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:814cea40df7e7c437260c0100ac79f99323a6ea66a12f4b62d3bd99dc0560932"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:c71f47074f2483480a63e0998ad6e63a9d50959ccc114f8b6169d82d149056ee"
         }
       },
       "factHash": "sha256:5699c05e0343f91bf3cdfef11e71d447273719b0ebda32b16db3ffa90d4460cc"
     },
     "job-14000-82077": {
-      "sourceHash": "sha256:be0a51e1a5c043d5d664bfa473b5639fae718061ded5cf8cc25b09a177c1f4ee",
-      "evidenceHash": "sha256:be0a51e1a5c043d5d664bfa473b5639fae718061ded5cf8cc25b09a177c1f4ee",
+      "sourceHash": "sha256:3c04ea18d50f7a408d178118e76f0ddd7a411027d82c63b2749da325f295e870",
+      "evidenceHash": "sha256:3c04ea18d50f7a408d178118e76f0ddd7a411027d82c63b2749da325f295e870",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82077",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82077",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "POSTDOC POSITION in Neuroinflammation and Neuroimmune Responses in Neurological Diseases and Injuries",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1106,31 +1176,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:6bab8e1914e40415658562cb66e37619671df55784d02f8148acac452f5140e6"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:adde33d27ab042a3de45ea61926a649ad11ed16cf09a47a09aa4d4b6fa0a7979"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:1160c24a808d5a3fc772c789712f652305f61a7f9945b1915229818c4c13db9d"
         }
       },
       "factHash": "sha256:97121edbb8b89a246258f205ebf18faad373977454b9314e0c5d2af7ed319dfa"
     },
     "job-14000-82078": {
-      "sourceHash": "sha256:9be2ea1999420e925780774dab43e58aafe4ad48b467691213d3017d011e362f",
-      "evidenceHash": "sha256:9be2ea1999420e925780774dab43e58aafe4ad48b467691213d3017d011e362f",
+      "sourceHash": "sha256:66fb28ff7fa7e79a2ba40dee8316cbbc85cd2e3aaeaddd498f05894d9068c163",
+      "evidenceHash": "sha256:66fb28ff7fa7e79a2ba40dee8316cbbc85cd2e3aaeaddd498f05894d9068c163",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82078",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82078",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "POSTDOC POSITION in Bioinformatics with a Focus on Tooth Regeneration and Repair",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1141,31 +1211,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:8c90feb0acbaf142ca9550e918d65a05f507b5c72f2ac80056f8a14572ee07b4"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:b27f61000e8cf8e4d3ee87e6b39678759c327761bef802286212a48030e84e16"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:084e1e74d40a0c4826e6b390466c235efaba4d578229f15f2e80ee631e830de5"
         }
       },
       "factHash": "sha256:e125222b88c5e817c016e20f546e9d5d30540661f62c904dff057e5d6e652cbb"
     },
     "job-14000-82079": {
-      "sourceHash": "sha256:ca8e0ac48cd52630f620e58103f9c4129f1111750a06fee4abb9e3becacbc150",
-      "evidenceHash": "sha256:ca8e0ac48cd52630f620e58103f9c4129f1111750a06fee4abb9e3becacbc150",
+      "sourceHash": "sha256:da2d2a0db400ba8383339ad07ae66299c91ceb753f6c7af78f3ef8ec20afd9d7",
+      "evidenceHash": "sha256:da2d2a0db400ba8383339ad07ae66299c91ceb753f6c7af78f3ef8ec20afd9d7",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82079",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82079",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "POSTDOC POSITION in Oncogenic Signalling in Melanoma",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1176,31 +1246,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:504c87aee92c396b05c19f12a3660a39dc4280281c34b05d70392977bc25b4dc"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:ea14670c36eaff2fb130e35a9160ed4d7d28447f1c1b0ad87f5b18692368d926"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:66c5fa3a2cb4c4494a23a51f5ae000dfc594ad0c58aaa910a7f0db14358a454e"
         }
       },
       "factHash": "sha256:bb28a5e58fc074548f51321ec7cac26652a0e7066453e8c28c414cceb0994d2f"
     },
     "job-14000-82080": {
-      "sourceHash": "sha256:f9125ca172ea3db1c9b83ba364a81a5b02ee1ef08fc1a83da4dbee166b584f2b",
-      "evidenceHash": "sha256:f9125ca172ea3db1c9b83ba364a81a5b02ee1ef08fc1a83da4dbee166b584f2b",
+      "sourceHash": "sha256:66e7f1e720049bcf6ed5ae3895731603f0a254db51fa95e5e884e19b463edf5e",
+      "evidenceHash": "sha256:66e7f1e720049bcf6ed5ae3895731603f0a254db51fa95e5e884e19b463edf5e",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82080",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82080",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "POSTDOC POSITION in CNS Barrier Biology",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1211,66 +1281,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:524b0ba43d35b57b23e7ac4633526d62e6efb81742e5879a5239fb9c5217df95"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:55f28df56e67f619de609d339a54dd01de3892bd5ded9fd15524b58e4e8f4206"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:95472c57f534f4cd9f575eb43df82e3b545a2fd80019f0cfb46cd5d1512df272"
         }
       },
       "factHash": "sha256:c725cc17844b00b529e2f615cc527b7e8b6d88deb53fec2e30db191c248f85eb"
     },
-    "job-14000-82113": {
-      "sourceHash": "sha256:51d23cfc8cb2ea12428659f53bd61a8d304c8214825ba5649374ed3097ee7aed",
-      "evidenceHash": "sha256:51d23cfc8cb2ea12428659f53bd61a8d304c8214825ba5649374ed3097ee7aed",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-04-job-14000-82113",
-      "reviewedAt": "2026-12-04T15:29:43Z",
-      "reviewedOriginalText": "Instructor of the Department of General Internal Medicine LF MU",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
-      "title": {
-        "zh-CN": "普通内科系讲师 LF MU",
-        "en": "Instructor of the Department of General Internal Medicine LF MU",
-        "cs": "Lektor katedry obecné interní medicíny LF MU"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
-          "contentHash": "sha256:27e00bc404e820d95265d1f112f93d21f883eee69f5ec04df53dae733ae4791a"
-        },
-        "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
-          "contentHash": "sha256:2d25787600c51980dc9fc5148226a0e95239e9fbf9bc4becc3c8faab5c48e933"
-        },
-        "cs": {
-          "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
-          "contentHash": "sha256:65ecb41627fc834d327a867ca1a2e142b6d6009126f61aca82341003bb9bdb67"
-        }
-      },
-      "factHash": "sha256:84ae320a6997b222eb1142379add15632d24ea6e261ed97ffe50a5563525f6f6"
-    },
     "job-14000-82153": {
-      "sourceHash": "sha256:3060390143de32c5c8df6f915790a95e96bf7d821f60c4ea112771a7e2a1c164",
-      "evidenceHash": "sha256:3060390143de32c5c8df6f915790a95e96bf7d821f60c4ea112771a7e2a1c164",
+      "sourceHash": "sha256:25adfb8dbde7466aebc491d20b60e7ce38c1672c40c2d435d69fa3b8a353634c",
+      "evidenceHash": "sha256:25adfb8dbde7466aebc491d20b60e7ce38c1672c40c2d435d69fa3b8a353634c",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82153",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82153",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Assistant Professor with focus on American Studies",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1281,31 +1316,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:2ba760cecf036d2ca69b6f3c369809f2c395624824bcb305a23cd023d7021624"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:3ff61b864e3d44a78215b8d4e3da3d201930dd40da1568630f24a0d93d6f9538"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:3bc3dd2ef6f374160f5d963688853b8017f907d4648ad7d78cb65beb81d9151d"
         }
       },
       "factHash": "sha256:bf193530045c196ba35d7baebb2330493b1b6733043f9b039a13561e5e6eed86"
     },
     "job-14000-82156": {
-      "sourceHash": "sha256:e808fbf6011361ac2aebfb1f614599ee78c29b04f2debaee1804aff8b31a1716",
-      "evidenceHash": "sha256:e808fbf6011361ac2aebfb1f614599ee78c29b04f2debaee1804aff8b31a1716",
+      "sourceHash": "sha256:a134c765acaee2eb37e195b6415ac2ba5a7550188a691b24c204e82ee195ff4d",
+      "evidenceHash": "sha256:a134c765acaee2eb37e195b6415ac2ba5a7550188a691b24c204e82ee195ff4d",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82156",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82156",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Senior Researcher / Staff Scientist in Federated Genomic Data Infrastructure",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1316,31 +1351,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:ce936f9910d3db40effe1a3b7772d58afa07d70097cd1414e9834a9a3f666094"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:94b4400331b245e3899d8f3796029b4db564c5328b2f16d90dbe7807cd633a73"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:745f3ab12e64fd12c07cd8debea36855eda63359819c9bf6db72018ba7aff207"
         }
       },
       "factHash": "sha256:f0b1351858dffbae7ca2371c4f1df5483c9e2c07c2929d0097c93606746fed2a"
     },
     "job-14000-82157": {
-      "sourceHash": "sha256:6040066b918737075fed9032379f1afcfb87da0cbef9e5f54c394179eab71517",
-      "evidenceHash": "sha256:6040066b918737075fed9032379f1afcfb87da0cbef9e5f54c394179eab71517",
+      "sourceHash": "sha256:2fc55701d2446d18e35434bbba481a028a5d8b1d6c17628b3a10918ff3d7bd25",
+      "evidenceHash": "sha256:2fc55701d2446d18e35434bbba481a028a5d8b1d6c17628b3a10918ff3d7bd25",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82157",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82157",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Assistant Professor of the First Department of Internal Medicine - Cardioangiology of the Faculty of Medicine MU",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1351,31 +1386,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:c744b5f5ef01cac4dab2ea9c6928a698c7d59079ebc4a617ec7a37bf8215e117"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:69b22b40126b7978bc6cb35e2e9d3c6732a02861175b577b02aac6976086cab5"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:1d836d7bff2394a08b73c9cec7d90495921cbf5e9b97b9e4b506d50f1e1e177c"
         }
       },
       "factHash": "sha256:c01c4ea4ad434eb21953ca55905ce765f1a8b2dc304aff14ce5dce806dfb62a3"
     },
     "job-14000-82158": {
-      "sourceHash": "sha256:2bdcd3abc6ff8d56b1b802ffcdfea3cd85c76b80fafaf2626c9cf9c952395b64",
-      "evidenceHash": "sha256:2bdcd3abc6ff8d56b1b802ffcdfea3cd85c76b80fafaf2626c9cf9c952395b64",
+      "sourceHash": "sha256:3ebb482be0d0746c2e73ecab8fe5843fd7a8c5409cbaa02bb309365d9f96d700",
+      "evidenceHash": "sha256:3ebb482be0d0746c2e73ecab8fe5843fd7a8c5409cbaa02bb309365d9f96d700",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82158",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82158",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Head of the Department of Civil Law",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1386,31 +1421,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:30c5bb3deea2fa36f59d2e95e3046833cec8028679303ad72de432cca32161a1"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:7739a24747de9ebffc6930c327ea388ba15d23ee94e49e61bf6dfc85243c452c"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:f1235a9afd20bc21309401d641a803c93e99e8da0e37b4b68fae8db039ff1ebf"
         }
       },
       "factHash": "sha256:eddeb98d5514baec853e6510fefc22a6fbd8c58d9f40cda72b4186f5412fbd9c"
     },
     "job-14000-82159": {
-      "sourceHash": "sha256:067a488cc48d6b00298aa0c66331c9e36ed992584d56fb312574632a4e079a9a",
-      "evidenceHash": "sha256:067a488cc48d6b00298aa0c66331c9e36ed992584d56fb312574632a4e079a9a",
+      "sourceHash": "sha256:eeb20fdd30795de38791ccedad156594a29bd9aeb6201602117abe52502b917a",
+      "evidenceHash": "sha256:eeb20fdd30795de38791ccedad156594a29bd9aeb6201602117abe52502b917a",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82159",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82159",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Head of the Department of Legal Theory",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1421,31 +1456,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:2a6fa521d813c3acb2c5b00b7c8abe7b596da3e8752b29c9eca5bee4f5a4a7bb"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:9a9c4e5100e5e2cfd34a493bd00959a72dee1e250034f32ac9fc1ea07890988a"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:2c23f46dbac906858cfb17b59a77353f7aaa6c2c78734b2f450743bf1025807b"
         }
       },
       "factHash": "sha256:ce394cb3404596ec52a7f379fbb11a37cd7861ebcb749e79f2c692ca16034d88"
     },
     "job-14000-82193": {
-      "sourceHash": "sha256:441f07b6ad13c75336b7a743822742fa261d452ed64c5a328a255e5767c2a945",
-      "evidenceHash": "sha256:441f07b6ad13c75336b7a743822742fa261d452ed64c5a328a255e5767c2a945",
+      "sourceHash": "sha256:87ed84438f42b7a902f54f7871cd4b7ac1c0ef735dd5ec6c4a60eeb927570485",
+      "evidenceHash": "sha256:87ed84438f42b7a902f54f7871cd4b7ac1c0ef735dd5ec6c4a60eeb927570485",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82193",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82193",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "PhD Candidate in the Synthesis of Anticancer Metallodrugs and Their Macrocyclic Carrier for Targeted Therapy",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1456,31 +1491,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:8c248828e015fa4a39d8befeeb604b21641d025cceca9327e209cd15d1b57048"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:d40ef2100054678014905b025d3d6e410ee20165acc47b86a9fba3212833660b"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:7af4464e4255dac34ac08c9303826b458d19b0e54590955c3af7d7a6ae4df6e6"
         }
       },
       "factHash": "sha256:ca94ecfbac305ad2ce92efdec49de35d15247ef811e49c12e59080f1e40221a5"
     },
     "job-14000-82194": {
-      "sourceHash": "sha256:62467e8600dd601fcc725e7713328cc56fb39cba66723fcdd51d1f7f20e1cdbe",
-      "evidenceHash": "sha256:62467e8600dd601fcc725e7713328cc56fb39cba66723fcdd51d1f7f20e1cdbe",
+      "sourceHash": "sha256:ee299a0159b063fe18608f8377149c3d4878678d3175b16de53ddf54327cddaf",
+      "evidenceHash": "sha256:ee299a0159b063fe18608f8377149c3d4878678d3175b16de53ddf54327cddaf",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-04-job-14000-82194",
-      "reviewedAt": "2026-12-04T15:29:43Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82194",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Assistant Professor at the Psychology Research Institute",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1491,31 +1526,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:b22e88dfcd8c2710a41799260bf4b35ef42180cb597538086feb0ea97702ced7"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:56d0127ffb1d49f07f44af132acea801fd94e572d4c654736b154b96484cc720"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:144ac88e6efb54dfd3d77d50021e99dfe6e208560ac2ba089126c785afef74cc"
         }
       },
       "factHash": "sha256:e4dc0d303aeae963db950ae29bd40f514dabd4444629f485322a3d91452083d9"
     },
     "job-14000-82233": {
-      "sourceHash": "sha256:ea4bb40274365f8a2d796f7a3b4c703475dcb27ebdc352d1263e4124f3ea58e8",
-      "evidenceHash": "sha256:ea4bb40274365f8a2d796f7a3b4c703475dcb27ebdc352d1263e4124f3ea58e8",
+      "sourceHash": "sha256:22269a42e9a5b2ccd6097a80390c7955ff24198e013b2ac89efef776dd1596b4",
+      "evidenceHash": "sha256:22269a42e9a5b2ccd6097a80390c7955ff24198e013b2ac89efef776dd1596b4",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-10-job-14000-82233",
-      "reviewedAt": "2026-12-10T18:47:41Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82233",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Assistant Professor at the Department of International Relations and European Studies specialising in energy policy",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1526,31 +1561,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:27210515162acd9d7febe995b52ca06650d7ca9657262115e1ff72a95c92d6a4"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:12c17758c355c4c285b62cc82f4c654c8e390f0203eb576eea77c3dd8c5e6aeb"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:7b0145f7c4958a52278561ea4ee3b3f999e83596ec431ebd9f31e3f196c3cf30"
         }
       },
       "factHash": "sha256:ca28f648c18f0d62515e71aef4b7587ac7f02eb7af2f0be2506f4a5da2438940"
     },
     "job-14000-82273": {
-      "sourceHash": "sha256:3ed0627d25b19b5a4f49eb57a4e27ec2583bee29b9167bf6a6a7a7da4266fbb9",
-      "evidenceHash": "sha256:3ed0627d25b19b5a4f49eb57a4e27ec2583bee29b9167bf6a6a7a7da4266fbb9",
+      "sourceHash": "sha256:0621b277c7700d88d2d9b131768dc24d3fc5439d852256d878cbb2f274a7db77",
+      "evidenceHash": "sha256:0621b277c7700d88d2d9b131768dc24d3fc5439d852256d878cbb2f274a7db77",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-16-job-14000-82273",
-      "reviewedAt": "2026-12-16T15:16:49Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82273",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Researcher at the Judicial Studies Institute (JUSTIN)",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1561,31 +1596,276 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:08d63e659565fe3a6124c37495d25720ed4c1a46701ff0a62376a2596151d9c1"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:55eed8369301703e77186977622bb9c8c55c7d730a60599aa12fc951b1f08a12"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:58472ece3100c984d71b87d8f5c5ceb19e0bd0ea4d821a02fc73944535e03820"
         }
       },
       "factHash": "sha256:7e73c562447e964be651ed041509d9e67ffad2197d6d77cc740d77c8c0ec4bdb"
     },
-    "job-14000-eu465466": {
-      "sourceHash": "sha256:a7a59082d19cb0ea9b0a65a845ec85c0c8c99b4c5794d2abed02edc73832196d",
-      "evidenceHash": "sha256:a7a59082d19cb0ea9b0a65a845ec85c0c8c99b4c5794d2abed02edc73832196d",
+    "job-14000-82293": {
+      "sourceHash": "sha256:b28ae6f74f47b225676578ee03ccb4f650c4abfc19778a0d57ff5c9433511404",
+      "evidenceHash": "sha256:b28ae6f74f47b225676578ee03ccb4f650c4abfc19778a0d57ff5c9433511404",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-11-08-job-14000-eu465466",
-      "reviewedAt": "2026-11-08T10:28:34Z",
+      "reviewEventId": "auto-2026-12-28-job-14000-82293",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Postdoctoral researcher in genomics and bioinformatics at the Laboratory of Plant Chromosome Biology lab",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "植物染色体生物学实验室基因组学与生物信息学博士后研究员",
+        "en": "Postdoctoral researcher in genomics and bioinformatics at the Laboratory of Plant Chromosome Biology lab",
+        "cs": "Postdoktorand v oblasti genomiky a bioinformatiky v laboratoři Botanické chromosomové biologie"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:f0718c88947ff02e4955edbaf3611afb01fea53ea70f423f656fab04e5b9bd62"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:ad2964edf155abcb7302f4f09e2b0747ab3dca641fb4958491786b3cedde5a59"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:d3e6be38206be92c98b701eebdc9c1d42dbc9440542e8946f97a48624e92fe05"
+        }
+      },
+      "factHash": "sha256:e0c38e98e33e231eea2bf7588cf11bc82fc30408437d96f260bb423e4576d948"
+    },
+    "job-14000-82294": {
+      "sourceHash": "sha256:111207c64873ddc1c9ef8e4c566e5e2fb7143831d6ae26b46775957a60dba9e1",
+      "evidenceHash": "sha256:111207c64873ddc1c9ef8e4c566e5e2fb7143831d6ae26b46775957a60dba9e1",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-14000-82294",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Researcher in high-entropy ceramic thin films",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "高熵陶瓷薄膜研究者",
+        "en": "Researcher in high-entropy ceramic thin films",
+        "cs": "Výzkumný pracovník v oblasti vysokootomových keramických tenkých filmů"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:195f69192906db7be96976a4a6d1064f5bce486f391e58853b95d9b7132b0cb3"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:54376c136af007322a1100d77b9884c276174f3eb59957e1ec10c5e56a333d3e"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:5de9ec21a5d737268629ccd7c1d4953e049d01c426ad2403e2db66082495194b"
+        }
+      },
+      "factHash": "sha256:0c000357455a6a020c023d227491f730cf4222c40f85662ee5bb81cbfb770e50"
+    },
+    "job-14000-82295": {
+      "sourceHash": "sha256:2c03082aab3cdbb454787e10d5c478e2110c8cb22d21d0b145e453a6c204a89b",
+      "evidenceHash": "sha256:2c03082aab3cdbb454787e10d5c478e2110c8cb22d21d0b145e453a6c204a89b",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-14000-82295",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Postdoctoral Researcher",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "博士后研究员",
+        "en": "Postdoctoral Researcher",
+        "cs": "Postdoktorand"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:15f6b632d33c3850471628cfb733bc8bad6763f44b9d413e4ca8e2dafcd36842"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:06bd802278dc9dadcee89920598a3f23068ff5ca8a2d573f17eedea95533ef0f"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:b0e4a89168fcb097900b6dcd19406dd38ac550d42d645ad9cb151899e7046462"
+        }
+      },
+      "factHash": "sha256:17f320e9fa7241ff47a0f5ccd77f392b9f1c30fbb4a261c14d2395c067a7ebff"
+    },
+    "job-14000-82296": {
+      "sourceHash": "sha256:68f0dae79c7c6579a886d4932c47ab335a2403ead925888ad2d43f6037d01b8c",
+      "evidenceHash": "sha256:68f0dae79c7c6579a886d4932c47ab335a2403ead925888ad2d43f6037d01b8c",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-14000-82296",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Project Manager for the CREATIC Centre of Excellence",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "CREATIC 优秀中心项目经理",
+        "en": "Project Manager for the CREATIC Centre of Excellence",
+        "cs": "Projektový manažer pro centrum významu CREATIC"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:03d1a6300e22e3c6d6e33c87e53ba7a772b9668c3526993114a5eb67c10b84d9"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:6ec4bd24d076ffbf28b6fd570b2113ae2374359bb9ce50257399f11567656c4a"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:ccfd830031ca67c6794c0b75f022879c3d8b30e0660d9b6a8dc9bd1055215da1"
+        }
+      },
+      "factHash": "sha256:45d36ff338278ac4c02cae09c7b1bda813a4f07872a61f6239a19469b7171317"
+    },
+    "job-14000-82297": {
+      "sourceHash": "sha256:613a199fe743bcc1844becfb72717185573b9d94d0b6e26980643ba93c9723e7",
+      "evidenceHash": "sha256:613a199fe743bcc1844becfb72717185573b9d94d0b6e26980643ba93c9723e7",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-14000-82297",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Assistant Professor of the Department of Histology and Embryology",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "组织学与胚胎学系助理教授",
+        "en": "Assistant Professor of the Department of Histology and Embryology",
+        "cs": "Odborný asistent oddělení histologie a embryologie"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:8d193f7b182b9078b8a9ead3548c7afbf26b08ef56c8fe0839ebede8fbead8c6"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:4e091deb2bb27e7ba0601ec5a93a47c7833e8ea8c62fd2e24e407705e1d79569"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:07c0cafef443b249710d56153168d8d84f4639689cea7ce321caf89002255ee2"
+        }
+      },
+      "factHash": "sha256:c2a37ba7233b9858a4e4ff023257cc5a80a05c80b072b929d8fdeeb5e5bafcba"
+    },
+    "job-14000-82299": {
+      "sourceHash": "sha256:3fab9442cd5f8a9e9d182c22b3d1b476e8dbeece6a4dd8c6d9d1436cc9a69e87",
+      "evidenceHash": "sha256:3fab9442cd5f8a9e9d182c22b3d1b476e8dbeece6a4dd8c6d9d1436cc9a69e87",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-14000-82299",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Ph.D. Fellowship",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "博士职位",
+        "en": "Ph.D. Fellowship",
+        "cs": "Doktorská pozice"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:d88ea5e81281e63ac923f421433718542fb280b450c5a3349bbeab489bef2048"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:f1e2d7c038b311393020dbac464fa8651e6dddddca117d5b1bfc910b186bc0c5"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:d3b4067a2bce12c6885831a72fd05b69766d069d3c7c99a6b8652346be980948"
+        }
+      },
+      "factHash": "sha256:e8de480cb8a01ff4a0674718b2549c54dedddf3d709153e1353f0a6839ef38fd"
+    },
+    "job-14000-82302": {
+      "sourceHash": "sha256:a44113aaa9cb723c6f3add68d6eb9944ad9adb0f528126b5b394c3b7673ada55",
+      "evidenceHash": "sha256:a44113aaa9cb723c6f3add68d6eb9944ad9adb0f528126b5b394c3b7673ada55",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-14000-82302",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "PhD Candidate in Plant Molecular Biology Decoding the Epigenetic Control of Plant Development and Regeneration",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "植物分子生物学博士候选人：解码植物发育和再生的表观遗传调控",
+        "en": "PhD Candidate in Plant Molecular Biology Decoding the Epigenetic Control of Plant Development and Regeneration",
+        "cs": "Doktorand v oblasti molekulární botaniky: Dešifrování epigenetického řízení vývoje a regenerace rostlin"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:fdd30ded55c205af5dff372caff02ad23c98c5128f13557b0aebd2987b23cc96"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:95e1941b8aa0164069ca47084447c21d4ef22e2f3bd4b0ff4e46408ee0a09c11"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:338f962bd5750df170261020199396c3fdaf8be2dac959b1bd55e97980ffda76"
+        }
+      },
+      "factHash": "sha256:03ee735db697ee6c3b174c4dc18bf32b66fe2a02d08049b1da68a4efb73cb247"
+    },
+    "job-14000-eu465466": {
+      "sourceHash": "sha256:771e8bdab64c89c173fd3856c33a26181118b2f2b918b8e0de7efc021d03d45d",
+      "evidenceHash": "sha256:771e8bdab64c89c173fd3856c33a26181118b2f2b918b8e0de7efc021d03d45d",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-14000-eu465466",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "cryo-EM of ribosomal complexes involved in eukaryotic translation control",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -1596,31 +1876,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-11-08T10:28:34Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:6205b6b8395eb70bfbb016da9f72cd87a41554d217552c8e753d5205742fa27a"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-11-08T10:28:34Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:a5a9e6a694bea1d7c2e3b833541035260e0a7e78dc233eb5eb5a29a52258e3d0"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-11-08T10:28:34Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:18c05b629610c43e99a4ec927786435afba1fd16c3588abf964ea9889990fe20"
         }
       },
       "factHash": "sha256:eb199bce513f52e1a8e8e46931b84bc4f51ee10e87f2781af097662a7bc1f04f"
     },
     "job-15000-40a8f4bd029b": {
-      "sourceHash": "sha256:bf55c3143f59c6a438e5eacd72694050c81cbca9235a6671546ccbdba748084a",
-      "evidenceHash": "sha256:bf55c3143f59c6a438e5eacd72694050c81cbca9235a6671546ccbdba748084a",
+      "sourceHash": "sha256:10066eea0d0cf881c11c059d411dbbf8ce680d48615d3b4397f4eb26288b7a36",
+      "evidenceHash": "sha256:10066eea0d0cf881c11c059d411dbbf8ce680d48615d3b4397f4eb26288b7a36",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-10-job-15000-40a8f4bd029b",
-      "reviewedAt": "2026-12-10T18:47:41Z",
+      "reviewEventId": "auto-2026-12-28-job-15000-40a8f4bd029b",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Odborný asistent / odborná asistentka v oboru biochemie (zkrácený úvazek)",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -1631,31 +1911,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:0caf4390c54a53f3ec59beaf4196cd19f5989b6e12da419d446919e8f6b53661"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:501c5a95449920bf5662b9be94a0fda1914aa327838a3f0e9954af0f092aca12"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:3e2907fe285129eabc42bf0a249bd1c5a78a86e69315e1f5d8406c97f208ea8b"
         }
       },
       "factHash": "sha256:c2285bc25b7689b8b9641336bbebf7a966a7bb686b9a5269f5b8c2e32074c80c"
     },
     "job-15000-4180a50a1e36": {
-      "sourceHash": "sha256:c76004f3b48d54bc49b5702e15853ee32ef1f6c37e4ea8308ccbb93f335d30bc",
-      "evidenceHash": "sha256:c76004f3b48d54bc49b5702e15853ee32ef1f6c37e4ea8308ccbb93f335d30bc",
+      "sourceHash": "sha256:11d5c8ad17d4cf3610aea450493d36b0336b8a8c8f557111154235516045f923",
+      "evidenceHash": "sha256:11d5c8ad17d4cf3610aea450493d36b0336b8a8c8f557111154235516045f923",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-16-job-15000-4180a50a1e36",
-      "reviewedAt": "2026-12-16T15:16:49Z",
+      "reviewEventId": "auto-2026-12-28-job-15000-4180a50a1e36",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Asistent/ka nebo odb. asistent/ka se zaměřením na kurzy zážitkové pedagogiky a komunik. dovednosti",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -1666,31 +1946,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:2ad6174edcdf788430bfa9ba46647fe652cc920cac79b1282d550a94660077d3"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:75cb7778b3bbecf1e0b21d67e6810230d0bf95368c7e388441f8b25b51e28dbd"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:90fb279f7fd318c02fd7733241e0e761acaed5b9b7082d79967b160698ffd7ba"
         }
       },
       "factHash": "sha256:da39b558d996d91580323b8367ddc9f74a0cbd58f42542c381ebfbd4205bcc62"
     },
     "job-15000-80a0a1d2e40d": {
-      "sourceHash": "sha256:396e07617cb61482e8f41b8c0e5b71e4d0810ac226b0c278745bbce2c7f4118c",
-      "evidenceHash": "sha256:396e07617cb61482e8f41b8c0e5b71e4d0810ac226b0c278745bbce2c7f4118c",
+      "sourceHash": "sha256:5eef2dc93ebfa546236e9190a8811dc6e1cd3b7d1d7ee30941b692d5093a2ba2",
+      "evidenceHash": "sha256:5eef2dc93ebfa546236e9190a8811dc6e1cd3b7d1d7ee30941b692d5093a2ba2",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-10-job-15000-80a0a1d2e40d",
-      "reviewedAt": "2026-12-10T18:47:41Z",
+      "reviewEventId": "auto-2026-12-28-job-15000-80a0a1d2e40d",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Asistent/ka, Odborný asistent/Odborná asistentka na Katedře správního práva a finančního práva",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -1701,31 +1981,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:5c1176cac72cce46d47e8891351678624a70cbf8075d2920128303b44e9dbbce"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:ca477467b548c2ae3d0297f632314206271f74a0819f425d04f6e0a5ea77c01e"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:258edf6cbb594aa85e0b500cf9e745943c0f6531752503746c7cd4a97bf9db28"
         }
       },
       "factHash": "sha256:9767aa04da717f2d90c6c464827d871f4c60f4037de6e48976103330d383c135"
     },
     "job-15000-9da525e30cb6": {
-      "sourceHash": "sha256:78aec9a3f4d26b5d497d41798633c4cf7b59a9364fcada37b8502f9c013a0383",
-      "evidenceHash": "sha256:78aec9a3f4d26b5d497d41798633c4cf7b59a9364fcada37b8502f9c013a0383",
+      "sourceHash": "sha256:9913b5c91ee7ca7811f41638e3cf6e2144042be54820085dbf0624a76b3d5bd7",
+      "evidenceHash": "sha256:9913b5c91ee7ca7811f41638e3cf6e2144042be54820085dbf0624a76b3d5bd7",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-16-job-15000-9da525e30cb6",
-      "reviewedAt": "2026-12-16T15:16:49Z",
+      "reviewEventId": "auto-2026-12-28-job-15000-9da525e30cb6",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Asistent/ka nebo odb. asistent/ka se zaměřením na kurzy zážitkové pedagogiky a sporty v přírodě",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -1736,31 +2016,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:7b3da683cfb3ee0da2a0b82d657bdb62d1cb16a9b1445a1a6be8679524b047ed"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:176ea668d8ca9dcd9de6b97453e5b0d1aa52a7ff7a5c7cbffa57ddc28f530069"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:ba726f1adf996478bd0c62211099a5696685e796a09dc589cd88261002d90974"
         }
       },
       "factHash": "sha256:4e01620810356b595043c037c44fcc523637ca44a76d1e41d8df51651619e5ef"
     },
     "job-15000-bb477451608b": {
-      "sourceHash": "sha256:9235a6ea10e16dd72cae463cd047cc80ee14f723a5438c54f7db18ecff3fb4ba",
-      "evidenceHash": "sha256:9235a6ea10e16dd72cae463cd047cc80ee14f723a5438c54f7db18ecff3fb4ba",
+      "sourceHash": "sha256:19caee3cd76e240c66c5501a42e8b41a74232b9659d6b8750e20e94a8bf2a6d9",
+      "evidenceHash": "sha256:19caee3cd76e240c66c5501a42e8b41a74232b9659d6b8750e20e94a8bf2a6d9",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-10-job-15000-bb477451608b",
-      "reviewedAt": "2026-12-10T18:47:41Z",
+      "reviewEventId": "auto-2026-12-28-job-15000-bb477451608b",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Veterinární technik / veterinární technička",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -1771,31 +2051,66 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:b3b18240b70917c89afd5beb021a10310ef4e19650742492670821404d28386f"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:1a0d60b361a536e319b0c799d9441514b64c557b6486c1397b3f549d85e447b9"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:b03b7450a289ea1f1d28370e8e221144a686090bb528cab42cccdd1fae7ec417"
         }
       },
       "factHash": "sha256:28c563a8fb016a8f0818b8a1b0d193d4ac48ea09a8a25e3dfc696f846cfa5b66"
     },
-    "job-15000-f54486263499": {
-      "sourceHash": "sha256:0254c3830daa87023b6930cdc0c44db8aaadad34eba4e9aa814850cc51e1db5e",
-      "evidenceHash": "sha256:0254c3830daa87023b6930cdc0c44db8aaadad34eba4e9aa814850cc51e1db5e",
+    "job-15000-c927d813034f": {
+      "sourceHash": "sha256:453098a73acbde51916f8d37ce312f5fde68452fbe4ffcb8cc686118761d69de",
+      "evidenceHash": "sha256:453098a73acbde51916f8d37ce312f5fde68452fbe4ffcb8cc686118761d69de",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-10-job-15000-f54486263499",
-      "reviewedAt": "2026-12-10T18:47:41Z",
+      "reviewEventId": "auto-2026-12-28-job-15000-c927d813034f",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Asistent/Asistentka, Odborný asistent/Odborná asistentka na Katedře ústavního práva",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
+      "title": {
+        "zh-CN": "助理/助理，自然地理系助理教授/助理教授",
+        "en": "Assistant/Assistantess, Assistant Professor/Assistant Professoress at the Institute of Constitutional Law",
+        "cs": "Asistent/Asistentka, Odborný asistent/Odborná asistentka na Katedře ústavního práva"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:36ebf6de58fec8ad166e849368e5475d3b531981b0b9bb5895e3403d7c25c540"
+        },
+        "en": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:392b2dab72cfa6c16c318d0067a8c3933b66ebe21a17b8a2851a6594033b0eb9"
+        },
+        "cs": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:7895ad9ce94e76bbf65030785c06121df05c0cd83baf920948ea6c473a493827"
+        }
+      },
+      "factHash": "sha256:a8c82d41840c14a7f689cbf54fb7d52b296740c0647fe63da9a4698b22062ea0"
+    },
+    "job-15000-f54486263499": {
+      "sourceHash": "sha256:705ea8db6ac6b4290d5f7be70cec078896b5d56e7d3b4d349fe11b31207ab379",
+      "evidenceHash": "sha256:705ea8db6ac6b4290d5f7be70cec078896b5d56e7d3b4d349fe11b31207ab379",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-15000-f54486263499",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Odborný asistent / odborná asistentka v oboru biochemie",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -1806,31 +2121,31 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:faea39e8be7371d4c086c49cffafeb8f7e8af7c14c03e1e15e256932387277fb"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:4651c9b77e3ea239586deabaead2eb5393e06a8e1456fa7120749a1f53f7241c"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:fcb2bcb19a686ab810b3a213e626347e0d9dee7416ff82a5853db0f6586cbce8"
         }
       },
       "factHash": "sha256:685759c980cc5461f09f9d007be0312749d69bf62ea099e4f7c07b7f852cc969"
     },
     "job-15000-f89e1a6c0210": {
-      "sourceHash": "sha256:a41058c09b86556eb6899c9f6b222de92344a9e31a9d53db4998cb0da0a28685",
-      "evidenceHash": "sha256:a41058c09b86556eb6899c9f6b222de92344a9e31a9d53db4998cb0da0a28685",
+      "sourceHash": "sha256:cf776838576c6f300332a09e06643b76aaad6ea8e561bf51ec53d127b6d7652b",
+      "evidenceHash": "sha256:cf776838576c6f300332a09e06643b76aaad6ea8e561bf51ec53d127b6d7652b",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-10-job-15000-f89e1a6c0210",
-      "reviewedAt": "2026-12-10T18:47:41Z",
+      "reviewEventId": "auto-2026-12-28-job-15000-f89e1a6c0210",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Docent/docentka v oboru biochemie",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -1841,56 +2156,21 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:bd38517009e8418c8dbf335d9f8bc3c4320447492ae36727a961ec4db1c08f4d"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:9381ad8eede4298e53ca2ad1c03f09af4b417294d970037d127b02ca40a23912"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:e1ba6ceb13d798574a7ff87734b11342b604de06c4090883dbbeba6499ec4ac2"
         }
       },
       "factHash": "sha256:a9ba258c7453eb5223a44f277fc82829c7415bf9dd0f8a9d2bc873bf04095043"
-    },
-    "job-17000-224": {
-      "sourceHash": "sha256:22b67f45a1ce1cff1cd1f8ff65c8b912f9681097ce2ff09a95d3bbb752dfc5fb",
-      "evidenceHash": "sha256:22b67f45a1ce1cff1cd1f8ff65c8b912f9681097ce2ff09a95d3bbb752dfc5fb",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-19-job-17000-224",
-      "reviewedAt": "2026-12-19T09:49:55Z",
-      "reviewedOriginalText": "Výzkumný pracovník / výzkumná pracovnice VZ3.1 – odborný asistent projektu „Biografie dezinformace“",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
-      "title": {
-        "zh-CN": "研究员/女研究员 VZ3.1 – 项目助理教授 '虚假信息的传记'",
-        "en": "Researcher / Researcher (female) VZ3.1 – Project Assistant Professor 'Biographies of Disinformation'",
-        "cs": "Výzkumný pracovník / výzkumná pracovnice VZ3.1 – odborný asistent projektu „Biografie dezinformace“"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:8987e78afe6591afb51f2e8a39fc4e8540d169d0a6e4386ec24b003bb03e1f8b"
-        },
-        "en": {
-          "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:e53e4ecb0268ca01be8e99e594cbf2a454e52f47d1141a9b596013b96c0a1eb8"
-        },
-        "cs": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:a8d356244e30e5fd06339b8616603dd8a91d2bed202d428d37b99b9749380c15"
-        }
-      },
-      "factHash": "sha256:445637ab5cefdb289a3bbe70d32e750dd90c61cc1be7a0beba5e9e42bd9da47f"
     },
     "job-17000-227": {
       "sourceHash": "sha256:0537bf29b4733bf499c66c377fbf0cd5a40760a282f9251278549559a0de7462",
@@ -2417,76 +2697,6 @@
       },
       "factHash": "sha256:07e7ae35498d5bd0b66c39a894d870306c23fc603fa08fa7454a6ab036471771"
     },
-    "job-21000-36446": {
-      "sourceHash": "sha256:fee8fb61f42341b32164650efb9e26f96255607c0cd79bd3f16bf6729dcb8dbc",
-      "evidenceHash": "sha256:fee8fb61f42341b32164650efb9e26f96255607c0cd79bd3f16bf6729dcb8dbc",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-10-job-21000-36446",
-      "reviewedAt": "2026-12-10T18:47:41Z",
-      "reviewedOriginalText": "DevOps & Software Engineer Department: Department of Cybernetics",
-      "reviewNote": "Automatic review: facts re-bound to the current extraction; titles carried from the human review of the same official title.",
-      "title": {
-        "zh-CN": "DevOps 与软件工程师（控制论系）",
-        "en": "DevOps & Software Engineer Department: Department of Cybernetics",
-        "cs": "DevOps a softwarový inženýr, Katedra kybernetiky"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
-          "contentHash": "sha256:b9696ab0dbb4bcc07386ffb4c78640230f4e009db38947f84c353e0b66f9439d"
-        },
-        "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
-          "contentHash": "sha256:e3625b484fd0ddf337f16c3cccda6c276042d24d742e55d057d42836990f26da"
-        },
-        "cs": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
-          "contentHash": "sha256:784245e55cd381471dc1d1dc940f6515b7fd7fefa2f08f30c22ccdfc8bc3718a"
-        }
-      },
-      "factHash": "sha256:10dd20ffa29b7f98e03faf13203955f735ad000a68718566911baee3672235f8"
-    },
-    "job-21000-36448": {
-      "sourceHash": "sha256:55018ac6a6222d3145aff16002ed3d244fedce9701e9f593343d0ec97ca7e6e2",
-      "evidenceHash": "sha256:55018ac6a6222d3145aff16002ed3d244fedce9701e9f593343d0ec97ca7e6e2",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-10-job-21000-36448",
-      "reviewedAt": "2026-12-10T18:47:41Z",
-      "reviewedOriginalText": "Robotics Systems Software Engineer Department: Department of Cybernetics",
-      "reviewNote": "Automatic review: facts re-bound to the current extraction; titles carried from the human review of the same official title.",
-      "title": {
-        "zh-CN": "机器人系统软件工程师（控制论系）",
-        "en": "Robotics Systems Software Engineer Department: Department of Cybernetics",
-        "cs": "Softwarový inženýr robotických systémů, Katedra kybernetiky"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
-          "contentHash": "sha256:b3b3ea4a355749eb0fce041dd42ceb615c7e223d5b11e1e967c0d54e4c4969e1"
-        },
-        "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
-          "contentHash": "sha256:8e21e30d5bf942855ead8ff732522bf8fdb455afe9b3a844b9aa74192fcb5a3e"
-        },
-        "cs": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
-          "contentHash": "sha256:730d401e2907cd283bffbf78beea9b35090ca90908a5b141a4e3daef60f237de"
-        }
-      },
-      "factHash": "sha256:d495dc94203e67f2c2f8fe9f0ce53656cc621a6ce350b95f5e2dae5d774cab7a"
-    },
     "job-21000-5711": {
       "sourceHash": "sha256:5332c75f4506b0baf831fbd68639509d9ed9233c44b43a7af05a891c91d7ec74",
       "evidenceHash": "sha256:5332c75f4506b0baf831fbd68639509d9ed9233c44b43a7af05a891c91d7ec74",
@@ -2557,41 +2767,6 @@
       },
       "factHash": "sha256:3f7bf08d38b606e241fe3b155c5e157fd414ddcdadde1e033aa7a9480f46e257"
     },
-    "job-21000-5720": {
-      "sourceHash": "sha256:63396e2be58ed7860eb392153a4d3555178408b7265b93514274891999eab4fd",
-      "evidenceHash": "sha256:63396e2be58ed7860eb392153a4d3555178408b7265b93514274891999eab4fd",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-04-job-21000-5720",
-      "reviewedAt": "2026-12-04T15:29:43Z",
-      "reviewedOriginalText": "Inzerát- HR asistent/ka",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
-      "title": {
-        "zh-CN": "人力资源助理",
-        "en": "HR Assistant",
-        "cs": "Inzerát- HR asistent/ka"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
-          "contentHash": "sha256:f084943472df392fc407270ff1d6058d3854fe29a605d52d7b04945623500856"
-        },
-        "en": {
-          "status": "machine",
-          "reviewedAt": "2026-12-04T15:29:43Z",
-          "contentHash": "sha256:ec9cf222d9ffca6f02ee8e9375f7c305d70a2adc85d376bafdd8143849e79d2c"
-        },
-        "cs": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-04T15:29:43Z",
-          "contentHash": "sha256:25b693f750046ce700a0f466ffdc80d0ec0d8a9fe3be47ee8382fae29966a16d"
-        }
-      },
-      "factHash": "sha256:a56f1fe096d0c2ff1cd62dc55b0f842ed8da91ef3aba9c0e97ab979bbbebce27"
-    },
     "job-21000-5726": {
       "sourceHash": "sha256:da7b78a81fe13dfc46f500526d2c8920da2323bb10664f3abe3421a79a981829",
       "evidenceHash": "sha256:da7b78a81fe13dfc46f500526d2c8920da2323bb10664f3abe3421a79a981829",
@@ -2634,8 +2809,8 @@
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-10-job-21000-5727",
-      "reviewedAt": "2026-12-10T18:47:41Z",
+      "reviewEventId": "auto-2026-12-28-job-21000-5727",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Výběrové řízení na pozice akademických pracovníků",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -2646,21 +2821,21 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:3c2757be483b3c305cd765940776466e9ea43bba86cc77fbadea63604eb17631"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:68ddfa95fcb34fc1432d7d2301e19c2890f7c46d0da058be85e8ccbd86adc48c"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-10T18:47:41Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:99d3d859dedc3c9be92def6df6f4779abc76eedfbf1f9bd13ca5d0ac6784f57c"
         }
       },
-      "factHash": "sha256:79d893c349947903cf2e467547c70cecd1253e7938525cc3f5f537b229e8b964"
+      "factHash": "sha256:7352d7fb8751459b9e3c445ba5beb83dc7cc3c18f658bdf98801c354615f3247"
     },
     "job-21000-5729": {
       "sourceHash": "sha256:be19aae05da13e6f1552a581bc1d90c784f4b94f3da6fd7099dfa000f7c9be34",
@@ -2802,6 +2977,41 @@
       },
       "factHash": "sha256:b29457d36b5027c2453e23b8fa595452512d4e19eacc2ee39eb40ef9d2784447"
     },
+    "job-21000-5742": {
+      "sourceHash": "sha256:a525cc629814fc8eaca5d4bec145f78b130295caa18cd27c98062d729e34e177",
+      "evidenceHash": "sha256:a525cc629814fc8eaca5d4bec145f78b130295caa18cd27c98062d729e34e177",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-21000-5742",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Projektový manažer/ manažerka pro mezinárodní partnerství a evropské projekty",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
+      "title": {
+        "zh-CN": "项目管理/国际合作伙伴关系和欧洲项目经理",
+        "en": "Project Manager / International Partnership and European Projects Manager",
+        "cs": "Projektový manažer/ manažerka pro mezinárodní partnerství a evropské projekty"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:27179a4d11f663b6dfbfb1cf064c4574af0f3404abc211157f737c9edf8b2fdd"
+        },
+        "en": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:19bb72cfad372479373c89d99b00725d700df49c52de467709217e944fe6b92c"
+        },
+        "cs": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:9e34f64eaa75c220d64bc9b679c792e5b600110775d8dcab5d7ba7b59c8e8854"
+        }
+      },
+      "factHash": "sha256:7aaf4334f67e4d717f912abd620d775cab43fbbb979ab89bdb36a0d302ba4aaa"
+    },
     "job-22000-126": {
       "sourceHash": "sha256:0a7df1f6a74231be61c196790a8b7c8986e67374f6e2f012881d2074dc941370",
       "evidenceHash": "sha256:0a7df1f6a74231be61c196790a8b7c8986e67374f6e2f012881d2074dc941370",
@@ -2907,15 +3117,50 @@
       },
       "factHash": "sha256:d516cad28be22966765f49581480d1411033c7512e2360c057daad252244acc9"
     },
-    "job-22539-5a2ae879aa35": {
-      "sourceHash": "sha256:bd9c7efeb9b7541825a9a3655995df0316b04a3ca847cfd0dfec373d96bbffff",
-      "evidenceHash": "sha256:bd9c7efeb9b7541825a9a3655995df0316b04a3ca847cfd0dfec373d96bbffff",
+    "job-22000-446": {
+      "sourceHash": "sha256:557319ff673a1e91d2c7eac42e7296c55ffdecfb23aa283ab8c22c1d3eefb8ce",
+      "evidenceHash": "sha256:557319ff673a1e91d2c7eac42e7296c55ffdecfb23aa283ab8c22c1d3eefb8ce",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-19-job-22539-5a2ae879aa35",
-      "reviewedAt": "2026-12-19T09:49:55Z",
+      "reviewEventId": "auto-2026-12-28-job-22000-446",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Odborný/ná asistent/ka se zaměřením na matematické modelování na Ústav matematiky, informatiky a kybernetiky (úvazek 0,5 až 1,0) - 446",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
+      "title": {
+        "zh-CN": "数学、计算机科学与计算机科学系数学建模方向助理教授（工作量0.5至1.0）- 446",
+        "en": "Assistant Professor (with focus on mathematical modeling) at the Faculty of Mathematics, Informatics and Cybernetics (0.5 to 1.0 FTE) - 446",
+        "cs": "Odborný/ná asistent/ka se zaměřením na matematické modelování na Ústav matematiky, informatiky a kybernetiky (úvazek 0,5 až 1,0) - 446"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:ea1f8e97750c568cbab28382a74687a6987561f98044449b7cc4b1596bfcd8c2"
+        },
+        "en": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:930372b60fb72897187137943ca85756bdd33c3dc084d3c8f53eb15604c3bcb4"
+        },
+        "cs": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:5f07622072dbebec4af0ba5a43a765bcb0c941180e3f04323d24cbc60e208be0"
+        }
+      },
+      "factHash": "sha256:42eed4bf90cba822bcb4afcbe7194417f07b95397696d3504d6580aa689cee94"
+    },
+    "job-22539-5a2ae879aa35": {
+      "sourceHash": "sha256:e4375684f1b41baef0bce55a53a4e0cd6b80ae126f8d8fe7fafa92592bc19027",
+      "evidenceHash": "sha256:e4375684f1b41baef0bce55a53a4e0cd6b80ae126f8d8fe7fafa92592bc19027",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-22539-5a2ae879aa35",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Výzkumný/á pracovník/ce v lékařských/zdravotnických vědách 0,3 až 1,0 Poloviční úvazek Institut lázeňství a balneologie, v.v.i., rozšiřuje svůj tým a vypisuje výběrové řízení na pozici Výzkumný/á pracovník/ce v lékařských/zdravotnických vědách v…",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -2926,17 +3171,17 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:7098a0d54cae61f37295bc0c3e64bfc0c1714f168be34fbe3f893d3ee61057b1"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:1f07a5b7e793a3b72add223d1e0b49a984c72f652d985a95a9eceebdf0590e40"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-19T09:49:55Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:890ad3b2b1b89af955c01ca39fb697b5f3277ca1ddbe25d05105f51e3ca0f3e5"
         }
       },
@@ -3432,76 +3677,6 @@
       },
       "factHash": "sha256:c2fc3a28bd73d89af7554d799a06acae8743f272b303bb723d616009dd03384b"
     },
-    "job-26000-2001557341": {
-      "sourceHash": "sha256:29bafcd1b18dacf1018b2ec2a166fd5792620d7dcb2daed2a540618f31e3ce5a",
-      "evidenceHash": "sha256:29bafcd1b18dacf1018b2ec2a166fd5792620d7dcb2daed2a540618f31e3ce5a",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-01-job-26000-2001557341",
-      "reviewedAt": "2026-12-01T21:09:21Z",
-      "reviewedOriginalText": "Akademický pracovník - Docent/docentka R3",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
-      "title": {
-        "zh-CN": "学术人员 - 副教授 R3",
-        "en": "Academic Staff - Associate Professor R3",
-        "cs": "Akademický pracovník - Docent/docentka R3"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-01T21:09:21Z",
-          "contentHash": "sha256:50939f4447f6bbe7b6c0347509b40f8dbb44eda2a085ad2e8914949d49ed4635"
-        },
-        "en": {
-          "status": "machine",
-          "reviewedAt": "2026-12-01T21:09:21Z",
-          "contentHash": "sha256:e119ae7b3ba06d26c5f736fdcb3a4648fd3076620ec5c33d64274b186655ca95"
-        },
-        "cs": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-01T21:09:21Z",
-          "contentHash": "sha256:e97f0a4b8ed8ce3f728f4b9268f43aeb5ac91f6c54f62082a042ff11d0c94051"
-        }
-      },
-      "factHash": "sha256:547a7b3b2d007968605733d26a2475c825fe0b738e840688ec47a70ee88b0711"
-    },
-    "job-26000-2001557343": {
-      "sourceHash": "sha256:f75195033f3a7b2b6a7ee5c8e225f20116112f176de60d2cff4431f72ea145d5",
-      "evidenceHash": "sha256:f75195033f3a7b2b6a7ee5c8e225f20116112f176de60d2cff4431f72ea145d5",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-01-job-26000-2001557343",
-      "reviewedAt": "2026-12-01T21:09:21Z",
-      "reviewedOriginalText": "Akademický pracovník - Odborný asistent/odborná asistentka R2",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
-      "title": {
-        "zh-CN": "学术人员 - 助理教授 R2",
-        "en": "Academic Staff - Assistant Professor R2",
-        "cs": "Akademický pracovník - Odborný asistent/odborná asistentka R2"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-01T21:09:21Z",
-          "contentHash": "sha256:4096dfbb2c4a061ad681051150c7f285efd3758764b557f7bd71e9d41ab254cf"
-        },
-        "en": {
-          "status": "machine",
-          "reviewedAt": "2026-12-01T21:09:21Z",
-          "contentHash": "sha256:2a2172ef0adb30dbb4febfbd22a6826f9d1062981d4c752c40d12e3311342e0e"
-        },
-        "cs": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-01T21:09:21Z",
-          "contentHash": "sha256:c72826b39676d2eebcef350f3aaf1e468adb0ce934b44f65895d4c88f3f8a52e"
-        }
-      },
-      "factHash": "sha256:0dd46975e5861969762fed812fc2a625df4d9719e64d034dbda5ba98c1e7bbc7"
-    },
     "job-26000-2001575846": {
       "sourceHash": "sha256:b914078f61ffa186de960e0c96c90a0a31a2f2cc44fd8c9c7b50048777943305",
       "evidenceHash": "sha256:b914078f61ffa186de960e0c96c90a0a31a2f2cc44fd8c9c7b50048777943305",
@@ -3537,41 +3712,6 @@
       },
       "factHash": "sha256:9cb3c2eae499801c9a5d04ffb22f971666b9c9b9a952fe08f57424808e8d1f3b"
     },
-    "job-26000-2001581260": {
-      "sourceHash": "sha256:ab4c5e1501c176fb1e54c75f49ec108af7ecf86548d96db7ac3aa9b020ea70db",
-      "evidenceHash": "sha256:ab4c5e1501c176fb1e54c75f49ec108af7ecf86548d96db7ac3aa9b020ea70db",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-16-job-26000-2001581260",
-      "reviewedAt": "2026-12-16T15:16:49Z",
-      "reviewedOriginalText": "Výzkumný asistent/Výzkumná asistentka (R1) -Ústav automobilního a dopravního inženýrství",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
-      "title": {
-        "zh-CN": "研究员助理/研究员（R1）- 汽车与交通运输工程系",
-        "en": "Research Assistant/Research Associate (R1) - Institute of Automotive and Transportation Engineering",
-        "cs": "Výzkumný asistent/Výzkumná asistentka (R1) -Ústav automobilního a dopravního inženýrství"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:1a1e8d99850d6b97c4c81aa0fa8f6a9b105b01a68869f4e6a3693784c9a42e78"
-        },
-        "en": {
-          "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:089150f1eb5f1f9701771771a44d25f7d2263bcf754edf37fd2e3d041326686b"
-        },
-        "cs": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:8a13e487a111aa3000b4d5af69b6f4d26ec41c470517848ee2ef9e348a4c4e87"
-        }
-      },
-      "factHash": "sha256:f67fb31073f103b51c80a154a866b820a86add192907aff98e9a8b50e82efb08"
-    },
     "job-26000-2001581333": {
       "sourceHash": "sha256:a1e0ae0fd06450e2430e4adc1df82b3eb442eadceac348c5e7de0cb427899de0",
       "evidenceHash": "sha256:a1e0ae0fd06450e2430e4adc1df82b3eb442eadceac348c5e7de0cb427899de0",
@@ -3579,8 +3719,8 @@
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-16-job-26000-2001581333",
-      "reviewedAt": "2026-12-16T15:16:49Z",
+      "reviewEventId": "auto-2026-12-28-job-26000-2001581333",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "Projektový manažer / projektová manažerka implementace AI",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
       "title": {
@@ -3591,21 +3731,21 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:40c284eca257fc1559b2fe9d5685bd6513e76588f38816a5dc990aff251ab2b8"
         },
         "en": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:20181b0deff0d8f8d533ebd54eaebe8e2ea772d250648450c414882e7fe3b61e"
         },
         "cs": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:1f1fdf0bedc086977bfde78fd5a36e6de428f04b8a9b6cff2978407f98fc5917"
         }
       },
-      "factHash": "sha256:3d2c31a5210bf6580fd921a414c91f246525e85b29aef83ec275d43bc76fadcd"
+      "factHash": "sha256:aceda06077f129f7aa6c8fca603fe1c2a20fb55688dd8133b3aa05c20399f938"
     },
     "job-26000-2001582948": {
       "sourceHash": "sha256:ebae1621597e8d50b70bd60f53d9bb88f065d2fcfc03f81a18b901ae591b4423",
@@ -3712,41 +3852,6 @@
       },
       "factHash": "sha256:9353a362ea3d73259f1020775bc940f78fdf90126ef733a85f79cb03bdf3c39c"
     },
-    "job-26000-2001594740": {
-      "sourceHash": "sha256:fe8b590d991d134dedab372d10f85b6ab75a4d596e187e77adcee10d4fb93fca",
-      "evidenceHash": "sha256:fe8b590d991d134dedab372d10f85b6ab75a4d596e187e77adcee10d4fb93fca",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-19-job-26000-2001594740",
-      "reviewedAt": "2026-12-19T09:49:55Z",
-      "reviewedOriginalText": "Manažer/manažerka projektu VVI ATOMES",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the cs title is the official one.",
-      "title": {
-        "zh-CN": "VV I ATOMES 项目经理",
-        "en": "Project Manager VVI ATOMES",
-        "cs": "Manažer/manažerka projektu VVI ATOMES"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:23e1c883bd6fc6297b87cd0ca966971293292d7654349f69b5e4c2756c6c8abc"
-        },
-        "en": {
-          "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:815bdbf66839717748e8707c2907d55fbe1c8a60556de634eac33b21a6a40a09"
-        },
-        "cs": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-19T09:49:55Z",
-          "contentHash": "sha256:4fe69fd5ee1c97289fc211c275c33c412ce59215128ab5799e2ac14b897634f9"
-        }
-      },
-      "factHash": "sha256:e7832125efaaa1447eab0e15c4bf7d37be3bc35d15be0d65b65a93a72c506592"
-    },
     "job-26000-2001597159": {
       "sourceHash": "sha256:d67b6c34dc1c258028fb750cdc4b156a6a399d43f8d87e658f911d7286b982fd",
       "evidenceHash": "sha256:d67b6c34dc1c258028fb750cdc4b156a6a399d43f8d87e658f911d7286b982fd",
@@ -3816,6 +3921,41 @@
         }
       },
       "factHash": "sha256:4b0f11a4c5f433bc52843e76f1b0bde479d968584a37d4620e059fa46a56d6ec"
+    },
+    "job-27000-113": {
+      "sourceHash": "sha256:03fac689406b6da62c7d7f1cf97af16105c35fe4584c7bc97fda725d4346a76e",
+      "evidenceHash": "sha256:03fac689406b6da62c7d7f1cf97af16105c35fe4584c7bc97fda725d4346a76e",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-27000-113",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Research Assistant",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "研究助理",
+        "en": "Research Assistant",
+        "cs": "Vědecký asistent"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:a8e05830139f79a30ef0d1be615fb517a5dfff2d076f16ed033484dec3c7e2d6"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:0195f308f8bffb079eebc7e5cace86e200c94e3598b000e6caeb585536dbf071"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:79480def3dd4f09582fa69184dc50531fdbf492f98c1a5649c4a0c45ecf76935"
+        }
+      },
+      "factHash": "sha256:eec6680d44c9ca4fb1ee0f589bcd248579c7e2b030c9cf232a09c6af30283ab1"
     },
     "job-27000-117": {
       "sourceHash": "sha256:a5dc7bb747f718eda940db405e4347211489f24947d203a56b538ac2690eb796",
@@ -3921,6 +4061,41 @@
         }
       },
       "factHash": "sha256:2edd07d8368eef7f7b853f39087c65eeda5dff9fdcf345426cbfea9f0034b0df"
+    },
+    "job-27000-123": {
+      "sourceHash": "sha256:60a7272ccc20e9542fdfdada95dc9750228ab515fb40ee96bdf27827c9bc4045",
+      "evidenceHash": "sha256:60a7272ccc20e9542fdfdada95dc9750228ab515fb40ee96bdf27827c9bc4045",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-27000-123",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Research Assistant",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "研究助理",
+        "en": "Research Assistant",
+        "cs": "Vědecký asistent"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:a8e05830139f79a30ef0d1be615fb517a5dfff2d076f16ed033484dec3c7e2d6"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:0195f308f8bffb079eebc7e5cace86e200c94e3598b000e6caeb585536dbf071"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:79480def3dd4f09582fa69184dc50531fdbf492f98c1a5649c4a0c45ecf76935"
+        }
+      },
+      "factHash": "sha256:fd4ac6ef8bc9ad9137844e095f6d735ba3bcd7cc62c64f25e131a171e705a93c"
     },
     "job-41000-773": {
       "sourceHash": "sha256:6cac4bab0c764eec6f9a05e3ef75792ebff25a61b21768927bd03abeb4714a66",
@@ -4133,14 +4308,14 @@
       "factHash": "sha256:6199ae2c4bba89d8062b62fddcf35b4b98ce9ae0dc1961afde5c60bfcb27aa7a"
     },
     "job-41000-788": {
-      "sourceHash": "sha256:81b49faf4a22959d1bb23c806f1aef81a61e7b4734aa17206cba1d73149b66df",
-      "evidenceHash": "sha256:81b49faf4a22959d1bb23c806f1aef81a61e7b4734aa17206cba1d73149b66df",
+      "sourceHash": "sha256:4fa66246f734322867bde66b850e15483c128ed9e58381e590356eedb2cb0a98",
+      "evidenceHash": "sha256:4fa66246f734322867bde66b850e15483c128ed9e58381e590356eedb2cb0a98",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-19-job-41000-788",
-      "reviewedAt": "2026-12-19T09:49:55Z",
+      "reviewEventId": "auto-2026-12-28-job-41000-788",
+      "reviewedAt": "2026-12-28T11:38:54Z",
       "reviewedOriginalText": "FTA: Assistant Professor",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
@@ -4151,17 +4326,17 @@
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:a331baba321adfbcd29f45f2c3e1612db82e911f33b495dbad87cd2e0819c17d"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-19T09:49:55Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:5d94cc9652674dd53304faf377529062273b3fdb712308a76944d2cbb0898c95"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-19T09:49:55Z",
+          "reviewedAt": "2026-12-28T11:38:54Z",
           "contentHash": "sha256:ba3142fc878481f2772533e4152c61e1d390a828e35aef3ab61d4e335c56d5c9"
         }
       },
@@ -4411,41 +4586,6 @@
         }
       },
       "factHash": "sha256:c2c829e7a1bc4dd790d7c00333ed6f378f2f07c5a55dda79c7bb6790e85ccd21"
-    },
-    "job-78025-8c0cbb06a4f0": {
-      "sourceHash": "sha256:99d69b73d5b0615228ce9c12db5c12294b9bd014c27d0e2254f706a172ca0fd8",
-      "evidenceHash": "sha256:99d69b73d5b0615228ce9c12db5c12294b9bd014c27d0e2254f706a172ca0fd8",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-11-06-job-78025-8c0cbb06a4f0",
-      "reviewedAt": "2026-11-06T10:54:30Z",
-      "reviewedOriginalText": "Call for Applications: Postdoctoral Research Position at Institute of Sociology of The Czech Academy of Sciences",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
-      "title": {
-        "zh-CN": "申请邀请：捷克科学院社会学研究所博士后研究员职位",
-        "en": "Call for Applications: Postdoctoral Research Position at Institute of Sociology of The Czech Academy of Sciences",
-        "cs": "Zájemce o pozici: Postdoktorandská výzkumná pozice na Ústavu sociologie Akademie věd ČR"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-11-06T10:54:30Z",
-          "contentHash": "sha256:48517cd8ef5a1962f877201c98b44fbc621b972a368fc1b5e21358d69cd23cf7"
-        },
-        "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-11-06T10:54:30Z",
-          "contentHash": "sha256:7ba38fa41ba68f83016afe35c2545637a41fc973822c655b96aec2ecea102076"
-        },
-        "cs": {
-          "status": "machine",
-          "reviewedAt": "2026-11-06T10:54:30Z",
-          "contentHash": "sha256:519567ec34bfb60ac5c5312f457ef9a6c33e8c656e6ba9eed304119a16a24bd8"
-        }
-      },
-      "factHash": "sha256:58de4097fd93f9b48bef8488c16261ffea84d49db61e83831e3fe207290749e4"
     },
     "job-78271-006e5013c4fe": {
       "sourceHash": "sha256:90cefe2d7fb4c5fd38631bef9cfe42ebbc330eb47537c0eb128683348b261168",
@@ -5392,76 +5532,6 @@
       },
       "factHash": "sha256:971bd686742b46ec7418f68d0569d85575069fdefd222a1041dfc60ddfc7f9be"
     },
-    "job-rvvi-61388955-avcr2018": {
-      "sourceHash": "sha256:6c470864edf18d692308468d751a5ec3f0a9423b068794f542525bd0febd2675",
-      "evidenceHash": "sha256:6c470864edf18d692308468d751a5ec3f0a9423b068794f542525bd0febd2675",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-16-job-rvvi-61388955-avcr2018",
-      "reviewedAt": "2026-12-16T15:16:49Z",
-      "reviewedOriginalText": "Postdoctoral Researcher in Li- and Na-ion Battery Materials",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
-      "title": {
-        "zh-CN": "锂离子和钠离子电池材料领域的博士后研究员",
-        "en": "Postdoctoral Researcher in Li- and Na-ion Battery Materials",
-        "cs": "Postdoktorand v oblasti materiálů pro Li- a Na-iontové baterie"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:a074c029f9afb5cfc36b54674332e2df9e5fbae74321ff6bba2738562989b199"
-        },
-        "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:3bd40f4e42e9fc5a3708cc93ffcdb7e88992c2dce9783e1fd44f78fd70da45dc"
-        },
-        "cs": {
-          "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:dd956054249a58aee1450e0b99d8131579b8b57de6413e55c1ca44999b6ec1dd"
-        }
-      },
-      "factHash": "sha256:9f5adaedb6738839c0ccb50e4546c600550fdcec3fb0af7b7c14bf82cd146201"
-    },
-    "job-rvvi-61388955-avcr2022": {
-      "sourceHash": "sha256:2dd3c5b075ab9c24ce516f91844351c0b5d66877d27804e0cc4c5e13b12f1093",
-      "evidenceHash": "sha256:2dd3c5b075ab9c24ce516f91844351c0b5d66877d27804e0cc4c5e13b12f1093",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-16-job-rvvi-61388955-avcr2022",
-      "reviewedAt": "2026-12-16T15:16:49Z",
-      "reviewedOriginalText": "PhD student in the field of membrane biophysics and advanced fluorescence microscopy",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
-      "title": {
-        "zh-CN": "膜生物物理和先进荧光显微镜领域的博士生",
-        "en": "PhD student in the field of membrane biophysics and advanced fluorescence microscopy",
-        "cs": "Doktorand v oblasti membránové biofyziky a pokročilé fluorescence mikroskopie"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:66ef256b0e0055b4c2142a99987f95c3db4e3a3937e461f71b92fb615945dbb2"
-        },
-        "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:3e9cce17c84541ccb65c060a2e249ebf71b062756b502975cfa0c1f452986a31"
-        },
-        "cs": {
-          "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:91bd5cf7ea1b28d7dd5e4a98d2356b831044aad27d5d460de15043e70aeeb128"
-        }
-      },
-      "factHash": "sha256:3cc62c28b48252b2f0ae1b7d653249372e7a19d9f235a0bae34d74ae36e4a270"
-    },
     "job-rvvi-61389013-avcr1977": {
       "sourceHash": "sha256:a5349f2b2fe8423253c448b4f33e602b8286ab3f4ebc993418782f8dcee92e26",
       "evidenceHash": "sha256:a5349f2b2fe8423253c448b4f33e602b8286ab3f4ebc993418782f8dcee92e26",
@@ -5672,6 +5742,76 @@
       },
       "factHash": "sha256:35ddfd888a63bca3f267175f5c422d34e55e47672118accf625b8d3609b2da24"
     },
+    "job-rvvi-67985904-avcr2049": {
+      "sourceHash": "sha256:a78ccdecbe75626482799464e7052adf50b47c687d29ea23e53f4a0ff69edf07",
+      "evidenceHash": "sha256:a78ccdecbe75626482799464e7052adf50b47c687d29ea23e53f4a0ff69edf07",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-rvvi-67985904-avcr2049",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "PhD Position in Developmental and Cell Biology",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "发育与细胞生物学博士职位",
+        "en": "PhD Position in Developmental and Cell Biology",
+        "cs": "Doktorská pozice v oblasti vývojové a buněčné biologie"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:55bf5de4d31a973c8799740eba74479410fac4af335c6e3e773fb411530d9525"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:54882478cb726d46a66f2d24cc498cf175723b5089605241095834709bd60040"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:71130901a257266dad33c947fdb224685ae9542466c1c563f2ae7ed2c3e9c1ef"
+        }
+      },
+      "factHash": "sha256:38df3049274af386a2e6488530a5196ae9fc2e72d2eda1552d3a2ecdd70222a5"
+    },
+    "job-rvvi-67985904-avcr2050": {
+      "sourceHash": "sha256:a735c09d73a75dc809e2de57a9a4d23bd0b9cd35736a04ab70d68a65e6b87a16",
+      "evidenceHash": "sha256:a735c09d73a75dc809e2de57a9a4d23bd0b9cd35736a04ab70d68a65e6b87a16",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-rvvi-67985904-avcr2050",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Postdoctoral Position in Developmental and Cell Biology",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "发育与细胞生物学博士后职位",
+        "en": "Postdoctoral Position in Developmental and Cell Biology",
+        "cs": "Postdoktorandská pozice v oblasti vývojové a buněčné biologie"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:e0d062489653a2e2692951585d15938b26d015c76e786f7bd69b82da28e7e1f7"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:82e392a0fa7ab9af44f4b851f065103bcaa9fb77b59d589fbb9da5f46ed84150"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:c3ea9766c6fafd9c69fd088ee9b1fe2a8372524093caa544c10d7b3eeccc6f6c"
+        }
+      },
+      "factHash": "sha256:6e28642bc5ddd047e5cb9274006067751f21a00dca265ee568a273da11d6944c"
+    },
     "job-rvvi-67985912-avcr2042": {
       "sourceHash": "sha256:0a33a3936ef081a2acddf1ad0359c446a6df78d0418e664e976bed97c2910f46",
       "evidenceHash": "sha256:0a33a3936ef081a2acddf1ad0359c446a6df78d0418e664e976bed97c2910f46",
@@ -5811,6 +5951,41 @@
         }
       },
       "factHash": "sha256:772515069ed38cd563769844a2ecaef31f3aaca349d1086b984e06dbd82e7da0"
+    },
+    "job-rvvi-67985955-avcr2061": {
+      "sourceHash": "sha256:d2aeddc6fc25dd4a4ed0a24414bfee4a50e54b4fde26885fe3bdce7c67121582",
+      "evidenceHash": "sha256:d2aeddc6fc25dd4a4ed0a24414bfee4a50e54b4fde26885fe3bdce7c67121582",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-rvvi-67985955-avcr2061",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Postdoctoral Researcher with a research focus on Novelty and inequalities in science",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "具有新颖性和科学不平等研究重点的博士后研究员",
+        "en": "Postdoctoral Researcher with a research focus on Novelty and inequalities in science",
+        "cs": "Postdoktorand s výzkumným zaměřením na inovativnost a nerovnosti v vědě"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:3c8ffc1610e4e94d63e3ae607773e180700e66b4d24abd280510483b5502d352"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:021d0a0c96546e3265cc78e4bbe56e31f7068fed76be8d51c52d9e2c193941c4"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:8bbc9ccecf56a3c6d59cbdb18770644830ee1602cb5f6eab43f4a0c04d4dd8cc"
+        }
+      },
+      "factHash": "sha256:97598ac673fab0bc8a9699c882d1191176c515133ba8ea5e8ae04ed06ce9ac69"
     },
     "job-rvvi-68081731-avcr1631": {
       "sourceHash": "sha256:8902f60d2685aa077db8210e9394c03928be7781f91fe7aba147f9f9d41ee6cd",
@@ -5952,41 +6127,6 @@
       },
       "factHash": "sha256:0f9c2ba4cce7488d12fc2dc62b66f3a1264a450bc56bf7683e435a79d5a7cbea"
     },
-    "job-rvvi-68378050-avcr2036": {
-      "sourceHash": "sha256:245c173ef65513befc526a9b1eecd699d4bda534ff7aa39adae9f7d668880b2d",
-      "evidenceHash": "sha256:245c173ef65513befc526a9b1eecd699d4bda534ff7aa39adae9f7d668880b2d",
-      "normalizationVersion": "fact-v2",
-      "reviewer": {
-        "role": "automatic_pipeline"
-      },
-      "reviewEventId": "auto-2026-12-16-job-rvvi-68378050-avcr2036",
-      "reviewedAt": "2026-12-16T15:16:49Z",
-      "reviewedOriginalText": "Bioinformatician – Research Data Analysis and Management",
-      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
-      "title": {
-        "zh-CN": "生物信息学家——研究数据分析与管理",
-        "en": "Bioinformatician – Research Data Analysis and Management",
-        "cs": "Bioinformatický pracovník – Analýza a správa výzkumných dat"
-      },
-      "locales": {
-        "zh-CN": {
-          "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:b5433ddaf05252b8374bb08d1798ae5061b7bb62106853f61774d050620ed266"
-        },
-        "en": {
-          "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:25078346e1c272218210353dffce9971a41d2909f4a28a1e1d9d98f5a70f8fbd"
-        },
-        "cs": {
-          "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:3334616ab6981a7cbf9f306f7d39159a497512539bf5e37e56c85150f873c006"
-        }
-      },
-      "factHash": "sha256:197fb0a15fced017a0f9b1c3d5e270d8852c4bb1edad33cded4e1425529f7f64"
-    },
     "job-rvvi-68378068-avcr2026": {
       "sourceHash": "sha256:bc6967f0ee47e8da741c823d8d8a41e37d6642dcfc28ac9651e9a6dde4ea0915",
       "evidenceHash": "sha256:bc6967f0ee47e8da741c823d8d8a41e37d6642dcfc28ac9651e9a6dde4ea0915",
@@ -6057,40 +6197,110 @@
       },
       "factHash": "sha256:2f4e789f24222f620d68f61714ac84d401e5f29f5ffd33fe79c3699ed9852bcc"
     },
-    "job-rvvi-68378271-avcr2000": {
-      "sourceHash": "sha256:a1d181363f0b36542d6e41ea4be103f815de317b1970cd50862f0d19dc98ddbf",
-      "evidenceHash": "sha256:a1d181363f0b36542d6e41ea4be103f815de317b1970cd50862f0d19dc98ddbf",
+    "job-rvvi-68378114-avcr2053": {
+      "sourceHash": "sha256:4f01bc8103aa0bb2ab6bf920d845860602c2ec796e70155ceda0990ed8d9b002",
+      "evidenceHash": "sha256:4f01bc8103aa0bb2ab6bf920d845860602c2ec796e70155ceda0990ed8d9b002",
       "normalizationVersion": "fact-v2",
       "reviewer": {
         "role": "automatic_pipeline"
       },
-      "reviewEventId": "auto-2026-12-16-job-rvvi-68378271-avcr2000",
-      "reviewedAt": "2026-12-16T15:16:49Z",
-      "reviewedOriginalText": "PhD Student in Quantum Nanoscience",
+      "reviewEventId": "auto-2026-12-28-job-rvvi-68378114-avcr2053",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "PhD student specialising in the situation in liberated Czechoslovakia and the role of Allied forces on its territory in 1945",
       "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
       "title": {
-        "zh-CN": "量子纳米科学博士生",
-        "en": "PhD Student in Quantum Nanoscience",
-        "cs": "Doktorand v oblasti kvantové nanovědy"
+        "zh-CN": "专注于1945年解放的捷克斯洛伐克局势及盟军在其领土上作用的博士生",
+        "en": "PhD student specialising in the situation in liberated Czechoslovakia and the role of Allied forces on its territory in 1945",
+        "cs": "Doktorand specializující se na situaci v osvobozené Československu a roli allií na jeho území v roce 1945"
       },
       "locales": {
         "zh-CN": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:6831fbd4e379a4a3053058a56266e11a3b7c358d783f5c7e87e0768b2b76e88e"
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:47734e562f717300af57ceefde9d2e45630808860df155c09697ed8fe42c5c27"
         },
         "en": {
           "status": "reviewed",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:ea187500c66edb924af02a03c8e861e6adcccf06d169e9c94412cc1898125b94"
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:02721279be347ad93451bcd321e7ca4ffbce77a19202849d2f79a8cc6cc7346e"
         },
         "cs": {
           "status": "machine",
-          "reviewedAt": "2026-12-16T15:16:49Z",
-          "contentHash": "sha256:12b94e8f301fbac0a8b6c72095a623c85375d3185bf5dbff35fe291d2ebd9f8b"
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:db79e80ce56e081b17bc9503f810c768d8d25ae014d418e3526c5ceeb8bf03ab"
         }
       },
-      "factHash": "sha256:f01a4c6e09152d3500d260303ab75004802e817b6670013ee28350af1ce8ca07"
+      "factHash": "sha256:613dc4d5de3ad730c35a7f692e60a47580d49f4702542648ac22db238bb933fa"
+    },
+    "job-rvvi-68378114-avcr2054": {
+      "sourceHash": "sha256:acd15b2e684f579336b6279d7c5f53583d2a01d05f6e1b994018f00fa2c386f6",
+      "evidenceHash": "sha256:acd15b2e684f579336b6279d7c5f53583d2a01d05f6e1b994018f00fa2c386f6",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-rvvi-68378114-avcr2054",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Doctoral Researcher in the Economic History of Czechoslovakia",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "捷克斯洛伐克经济史博士研究员职位",
+        "en": "Doctoral Researcher in the Economic History of Czechoslovakia",
+        "cs": "Doktorandská pozice v ekonomické historii Československa"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:56e8a0ee6ef408279296e0034bb954c584c93d48183b051b1036db765fefaed8"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:fd127c71ac9465e1163509a65604fb86b65ebeef068d028001160f63dda82e89"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:0a7a9d223e9ebff94775028aa04aab55f0baec2866469a51a6f1af00fc3eba8e"
+        }
+      },
+      "factHash": "sha256:077ab10d9166edec576d054c5a06f4bcef5edc91b4c9a0dc5bd9e341d52b8998"
+    },
+    "job-rvvi-68378114-avcr2055": {
+      "sourceHash": "sha256:ce811d6af5c534d1b51a8434f304e6eca6ce50b69c08e2069eaf0898aa69de0a",
+      "evidenceHash": "sha256:ce811d6af5c534d1b51a8434f304e6eca6ce50b69c08e2069eaf0898aa69de0a",
+      "normalizationVersion": "fact-v2",
+      "reviewer": {
+        "role": "automatic_pipeline"
+      },
+      "reviewEventId": "auto-2026-12-28-job-rvvi-68378114-avcr2055",
+      "reviewedAt": "2026-12-28T11:38:54Z",
+      "reviewedOriginalText": "Postdoctoral Researcher in the Economic History of Czechoslovakia",
+      "reviewNote": "Automatic review: facts are the collector's evidence-based extraction; titles machine-translated offline (llama.cpp-b11347/qwen3-8b-q4km/titles-v1), the en title is the official one.",
+      "title": {
+        "zh-CN": "捷克斯洛伐克经济史博士后研究员",
+        "en": "Postdoctoral Researcher in the Economic History of Czechoslovakia",
+        "cs": "Postdoktorand v oblasti ekonomické historie Československa"
+      },
+      "locales": {
+        "zh-CN": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:eb11c20f88a4d667faca51b980ab4bebd224cb0ee3c112036a4f81c618391fcb"
+        },
+        "en": {
+          "status": "reviewed",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:50936e2498c8931b4b37cff991cbaedfc8ef5a5a00edc3d22e3ea6a393d40e15"
+        },
+        "cs": {
+          "status": "machine",
+          "reviewedAt": "2026-12-28T11:38:54Z",
+          "contentHash": "sha256:3488b2387e2e4dd643233408a1cf07fe43a869e6d7a83d82cbb099e7be7cfb35"
+        }
+      },
+      "factHash": "sha256:179b6d6b4276e5da02925ae77ff29bf2415b56344c4fcb5541a0c482ba04c19e"
     },
     "job-rvvi-68378289-avcr2038": {
       "sourceHash": "sha256:61df698dff7440133382f22d0bbb1b59a3812c195aafb793eb46275186d2bd24",
