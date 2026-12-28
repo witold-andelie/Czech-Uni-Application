@@ -1,9 +1,9 @@
 {
   "note": "Committed regression floor for data/sources/admissions/programme-links.json. CI fails when any school or the total resolves fewer school-owned programme pages than this. Raise it when coverage genuinely improves; revise it with the reason recorded in revisionNotes when the register itself shrinks.",
-  "recordedFromGeneratedAt": "2026-12-25T13:13:16Z",
+  "recordedFromGeneratedAt": "2026-12-28T14:02:08Z",
   "denominatorBasis": "MŠMT register rows published for the school in the active inventory",
-  "resolvedTotal": 4204,
-  "offeringsTotal": 5122,
+  "resolvedTotal": 4203,
+  "offeringsTotal": 5121,
   "schoolNames": {
     "msmt-vs_14000": "Masarykova univerzita",
     "msmt-vs_41000": "Česká zemědělská univerzita v Praze",
@@ -50,7 +50,7 @@
   "resolvedBySchool": {
     "msmt-vs_11000": 896,
     "msmt-vs_12000": 209,
-    "msmt-vs_13000": 135,
+    "msmt-vs_13000": 134,
     "msmt-vs_14000": 449,
     "msmt-vs_15000": 401,
     "msmt-vs_16000": 3,
@@ -128,6 +128,7 @@
     "2026-11-01: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_12000 inv-722bdd8083a8",
     "2026-11-02: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_17000 inv-c37ca6b26b86",
     "2026-11-04: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_15000 inv-6d90dda22ced",
-    "2026-12-07: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_15000 inv-5525a95da056"
+    "2026-12-07: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_15000 inv-5525a95da056",
+    "2026-12-28: lowered automatically by 1 because the MŠMT register no longer lists these rows, whose school-owned pages were retired (row_left_register): msmt-vs_13000 inv-d78ecf23b44f"
   ]
 }
