@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:02:42Z",
+  "generatedAt": "2027-01-01T11:45:19Z",
   "dataClass": "operational_coverage_audit",
   "catalogKind": "coverage_evidence_not_opportunity_publication",
   "schemaVersion": 2,
@@ -12,10 +12,10 @@
     "supportedPaidMaster": "supportedCandidate AND the paidMaster facts"
   },
   "publication": {
-    "activeVersion": "v2026-12-28.2",
-    "publishedAt": "2026-12-28T14:02:42Z",
-    "candidateGenerationId": "cg-98659ea919514b56b28f8dfe10eb4042",
-    "sourceRunSetDigest": "sha256:6edae11a70a8aefc8d41f296a61669949a8cebc081eca567d1d194a038d0509f",
+    "activeVersion": "v2027-01-01.1",
+    "publishedAt": "2027-01-01T11:45:18Z",
+    "candidateGenerationId": "cg-150e6a9a6fee47dc824b3d0e38b73f56",
+    "sourceRunSetDigest": "sha256:742f774beaa7d332751d9a3516e82c84e58d93a89ad9da57c70803411b4a6497",
     "reportBoundToActiveVersion": true,
     "historical": false
   },
@@ -532,7 +532,7 @@
   },
   "jobs": {
     "registeredOfficialListingSources": 49,
-    "lastRunCompleteSources": 8,
+    "lastRunCompleteSources": 5,
     "lastDiscoverySuccessAt": null,
     "discoveryIntervalHours": 4,
     "lastStatusRecheckSuccessAt": null,
@@ -561,18 +561,18 @@
     },
     "independentNonHeiOfficialSources": 14,
     "inventoryRows": 5124,
-    "discoveredCandidates": 1039,
-    "currentCandidates": 263,
-    "supportedCandidates": 237,
-    "unspecifiedScopeCandidates": 26,
-    "reviewPending": 22,
-    "approved": 215,
-    "public": 191,
-    "currentOpenOrUnknown": 237,
-    "currentPaidMasterScopeCandidates": 53,
-    "supportedPaidMasterScopeCandidates": 53,
-    "publishedRecords": 385,
-    "publishedPaidMasterScopeJobs": 42,
+    "discoveredCandidates": 1047,
+    "currentCandidates": 246,
+    "supportedCandidates": 223,
+    "unspecifiedScopeCandidates": 23,
+    "reviewPending": 21,
+    "approved": 202,
+    "public": 190,
+    "currentOpenOrUnknown": 223,
+    "currentPaidMasterScopeCandidates": 47,
+    "supportedPaidMasterScopeCandidates": 47,
+    "publishedRecords": 384,
+    "publishedPaidMasterScopeJobs": 44,
     "sourceConnectedSchools": 31,
     "fullyAssessedSchoolScope": 0,
     "missingInstitutions": [
@@ -695,24 +695,19 @@
     "lastDiscoveryRun": {
       "runKind": "selected_sources",
       "expectedSourceIds": [
-        "muni-careers",
-        "czu-central-jobs",
-        "upce-central-vacancies",
-        "slu-central-vacancies",
-        "unob-academic-selection",
-        "jamu-faculty-vacancies",
-        "peuni-central-careers",
-        "unyp-central-careers"
+        "vse-central-careers",
+        "ujep-open-positions",
+        "uhk-central-selection",
+        "tul-central-careers",
+        "mup-central-vacancies",
+        "polac-central-vacancies"
       ],
       "completeSourceIds": [
-        "czu-central-jobs",
-        "jamu-faculty-vacancies",
-        "muni-careers",
-        "peuni-central-careers",
-        "slu-central-vacancies",
-        "unob-academic-selection",
-        "unyp-central-careers",
-        "upce-central-vacancies"
+        "mup-central-vacancies",
+        "polac-central-vacancies",
+        "tul-central-careers",
+        "uhk-central-selection",
+        "vse-central-careers"
       ],
       "deferredSourceIds": [],
       "lastScheduledSuccessAt": null,
@@ -720,48 +715,8 @@
       "singleSourceRefreshCannotCountAsAllSourceSuccess": true,
       "perSourceRunStatus": [
         {
-          "sourceId": "muni-careers",
-          "parserVersion": "muni_vacancies",
-          "attempted": true,
-          "attempts": 39,
-          "failedAttempts": 0,
-          "lastAttemptAt": null,
-          "runComplete": true,
-          "overdue": false
-        },
-        {
-          "sourceId": "czu-central-jobs",
-          "parserVersion": "czu_pozice_rest",
-          "attempted": true,
-          "attempts": 16,
-          "failedAttempts": 0,
-          "lastAttemptAt": null,
-          "runComplete": true,
-          "overdue": false
-        },
-        {
-          "sourceId": "upce-central-vacancies",
+          "sourceId": "vse-central-careers",
           "parserVersion": "generic_listing_links",
-          "attempted": true,
-          "attempts": 3,
-          "failedAttempts": 0,
-          "lastAttemptAt": null,
-          "runComplete": true,
-          "overdue": false
-        },
-        {
-          "sourceId": "slu-central-vacancies",
-          "parserVersion": "generic_listing_links",
-          "attempted": true,
-          "attempts": 1,
-          "failedAttempts": 0,
-          "lastAttemptAt": null,
-          "runComplete": true,
-          "overdue": false
-        },
-        {
-          "sourceId": "unob-academic-selection",
-          "parserVersion": "inline_heading_jobs",
           "attempted": true,
           "attempts": 4,
           "failedAttempts": 0,
@@ -770,19 +725,39 @@
           "overdue": false
         },
         {
-          "sourceId": "jamu-faculty-vacancies",
-          "parserVersion": "inline_heading_jobs",
+          "sourceId": "ujep-open-positions",
+          "parserVersion": "ujep_open_positions",
           "attempted": true,
-          "attempts": 2,
-          "failedAttempts": 0,
+          "attempts": 11,
+          "failedAttempts": 1,
           "lastAttemptAt": null,
-          "runComplete": true,
-          "overdue": false
+          "runComplete": false,
+          "overdue": true
         },
         {
-          "sourceId": "peuni-central-careers",
+          "sourceId": "uhk-central-selection",
           "parserVersion": "generic_listing_links",
           "attempted": true,
+          "attempts": 17,
+          "failedAttempts": 0,
+          "lastAttemptAt": null,
+          "runComplete": true,
+          "overdue": false
+        },
+        {
+          "sourceId": "tul-central-careers",
+          "parserVersion": "tul_careers",
+          "attempted": true,
+          "attempts": 97,
+          "failedAttempts": 0,
+          "lastAttemptAt": null,
+          "runComplete": true,
+          "overdue": false
+        },
+        {
+          "sourceId": "mup-central-vacancies",
+          "parserVersion": "inline_heading_jobs",
+          "attempted": true,
           "attempts": 1,
           "failedAttempts": 0,
           "lastAttemptAt": null,
@@ -790,10 +765,10 @@
           "overdue": false
         },
         {
-          "sourceId": "unyp-central-careers",
-          "parserVersion": "inline_heading_jobs",
+          "sourceId": "polac-central-vacancies",
+          "parserVersion": "generic_listing_links",
           "attempted": true,
-          "attempts": 1,
+          "attempts": 4,
           "failedAttempts": 0,
           "lastAttemptAt": null,
           "runComplete": true,
@@ -876,8 +851,8 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 11,
-        "currentPaidMasterScopeCandidates": 3,
+        "currentCandidateJobs": 9,
+        "currentPaidMasterScopeCandidates": 2,
         "publishedPaidMasterScopeJobs": 2
       },
       {
@@ -894,9 +869,9 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 18,
+        "currentCandidateJobs": 17,
         "currentPaidMasterScopeCandidates": 4,
-        "publishedPaidMasterScopeJobs": 3
+        "publishedPaidMasterScopeJobs": 4
       },
       {
         "institutionId": "msmt-vs_13000",
@@ -912,7 +887,7 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 7,
+        "currentCandidateJobs": 6,
         "currentPaidMasterScopeCandidates": 1,
         "publishedPaidMasterScopeJobs": 0
       },
@@ -930,8 +905,8 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 38,
-        "currentPaidMasterScopeCandidates": 15,
+        "currentCandidateJobs": 33,
+        "currentPaidMasterScopeCandidates": 11,
         "publishedPaidMasterScopeJobs": 11
       },
       {
@@ -948,7 +923,7 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 13,
+        "currentCandidateJobs": 9,
         "currentPaidMasterScopeCandidates": 0,
         "publishedPaidMasterScopeJobs": 0
       },
@@ -984,7 +959,7 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 9,
+        "currentCandidateJobs": 10,
         "currentPaidMasterScopeCandidates": 0,
         "publishedPaidMasterScopeJobs": 0
       },
@@ -1060,8 +1035,8 @@
           }
         ],
         "currentCandidateJobs": 37,
-        "currentPaidMasterScopeCandidates": 14,
-        "publishedPaidMasterScopeJobs": 14
+        "currentPaidMasterScopeCandidates": 13,
+        "publishedPaidMasterScopeJobs": 13
       },
       {
         "institutionId": "msmt-vs_22000",
@@ -1095,9 +1070,9 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 19,
-        "currentPaidMasterScopeCandidates": 5,
-        "publishedPaidMasterScopeJobs": 5
+        "currentCandidateJobs": 17,
+        "currentPaidMasterScopeCandidates": 3,
+        "publishedPaidMasterScopeJobs": 3
       },
       {
         "institutionId": "msmt-vs_24000",
@@ -1149,8 +1124,8 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 9,
-        "currentPaidMasterScopeCandidates": 2,
+        "currentCandidateJobs": 8,
+        "currentPaidMasterScopeCandidates": 4,
         "publishedPaidMasterScopeJobs": 2
       },
       {
@@ -1174,9 +1149,9 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 5,
+        "currentCandidateJobs": 3,
         "currentPaidMasterScopeCandidates": 1,
-        "publishedPaidMasterScopeJobs": 0
+        "publishedPaidMasterScopeJobs": 1
       },
       {
         "institutionId": "msmt-vs_28000",
@@ -1228,7 +1203,7 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 8,
+        "currentCandidateJobs": 10,
         "currentPaidMasterScopeCandidates": 3,
         "publishedPaidMasterScopeJobs": 3
       },
@@ -1510,7 +1485,7 @@
             "lastSuccessAt": null
           }
         ],
-        "currentCandidateJobs": 1,
+        "currentCandidateJobs": 0,
         "currentPaidMasterScopeCandidates": 0,
         "publishedPaidMasterScopeJobs": 0
       },
